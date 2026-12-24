@@ -1,0 +1,9 @@
+{
+ "source_pe": "11_inject_tcp_net_x64.exe",
+ "image_base": 268435456,
+ "total_functions": 220,
+ "decompiled_functions": 220,
+ "fallback_disassembly_functions": 0,
+ "fallback": [],
+ "elapsed_sec": 1.89
+}

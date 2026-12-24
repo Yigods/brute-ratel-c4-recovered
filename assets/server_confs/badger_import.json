@@ -1,0 +1,23 @@
+{
+    "b-0": {
+        "b_arch": "x64",
+        "b_bld": "19045",
+        "b_c2": "https://172.16.219.1:443",
+        "b_c2_id": "primary-c2",
+        "b_cookie": "IRF5OFURBV24VA33DP6NM2ELL7U7AUNS",
+        "b_h_name": "DESKTOP-G15FRLS",
+        "b_ip": "192.16.219.145",
+        "b_l_ip": "172.16.219.1",
+        "b_p_name": "Z:\\docs\\loader\\badger.exe",
+        "b_pid": "8600",
+        "b_seen": "06-10-2024 04:23:52",
+        "b_tid": "8788",
+        "b_uid": "vendetta",
+        "b_type": "",
+        "b_wver": "x64/10.0",
+        "dead": false,
+        "is_pvt": false,
+        "pipeline": "Direct",
+        "pvt_master": ""
+    }
+}

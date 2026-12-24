@@ -1,0 +1,35 @@
+{
+ "source_pe": "15_inject_smb_min_x64.exe",
+ "image_base": 268435456,
+ "total_functions": 242,
+ "decompiled_functions": 237,
+ "fallback_disassembly_functions": 5,
+ "fallback": [
+  {
+   "ea": 268442544,
+   "name": "sub_10001BB0",
+   "size": 32
+  },
+  {
+   "ea": 268442576,
+   "name": "sub_10001BD0",
+   "size": 104
+  },
+  {
+   "ea": 268450192,
+   "name": "sub_10003990",
+   "size": 93
+  },
+  {
+   "ea": 268467664,
+   "name": "sub_10007DD0",
+   "size": 69
+  },
+  {
+   "ea": 268497792,
+   "name": "sub_1000F380",
+   "size": 162
+  }
+ ],
+ "elapsed_sec": 2.1
+}

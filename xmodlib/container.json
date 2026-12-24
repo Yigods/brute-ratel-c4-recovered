@@ -1,0 +1,25 @@
+{
+ "file": "xmodlib.bin",
+ "file_size": 4809744,
+ "sha256": "f405d37deda25310c3ce745bddeadb7759cd641a5193d6ba37a6a79a791c3468",
+ "header_size": 16,
+ "header_hex": "010000000edf6805388cb49431000000",
+ "header_fields_le_u32": [
+  1,
+  90758926,
+  2494860344,
+  49
+ ],
+ "xor_key": "1710612b40512747",
+ "modules_offset": 16,
+ "modules_size": 4809533,
+ "alignment_pad_size": 3,
+ "alignment_pad_hex": "000000",
+ "trailer_offset": 4809552,
+ "trailer_size": 192,
+ "trailer_hex": "376530356634376438613831323731393a327357696951476537624354486a594237456a43674e35653571775634784f7a7a6741743671393352676e6365597a6c66565076676c62715955565964346e4e75393767372f6c6d504879385075764b2f4f53445565724f2f36346569624c72467a353736485270584a2f3547536a6639303655353678422f7a35715a37744d0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "trailer_ascii": "7e05f47d8a812719:2sWiiQGe7bCTHjYB7EjCgN5e5qwV4xOzzgAt6q93RgnceYzlfVPvglbqYUVYd4nNu97g7/lmPHy8PuvK/OSDUerO/64eibLrFz576HRpXJ/5GSjf906U56xB/z5qZ7tM",
+ "trailer_note": "plaintext activation/license record appended after the module region; starts at 16-byte aligned offset; 145 ASCII bytes plus zero padding to 192 bytes.",
+ "modules_sha256": "ae9b92bbced40497f0c82a94f4d310f299df172636e41bbb2013a889e459e3f0",
+ "module_count": 38
+}

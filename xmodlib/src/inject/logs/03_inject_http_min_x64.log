@@ -1,0 +1,20 @@
+[MCP] Plugin loaded, server will start automatically
+[MCP] Autostarting server...
+03_inject_http_min_x64.exe funcs 247 decompiled 246 fallback 1 elapsed 2.28
+Traceback (most recent call last):
+  File "/Users/yigod/.idapro/plugins/ida_mcp.py", line 132, in ready_to_run
+    self.plugin.run(0)
+  File "/Users/yigod/.idapro/plugins/ida_mcp.py", line 201, in run
+    from ida_mcp import MCP_SERVER, IdaMcpHttpRequestHandler, init_caches, set_local_instance
+  File "/Users/yigod/.idapro/plugins/ida_mcp/__init__.py", line 23, in <module>
+    from . import rpc
+  File "/Users/yigod/.idapro/plugins/ida_mcp/rpc.py", line 4, in <module>
+    from .zeromcp import McpRpcRegistry, McpServer, McpToolError, McpHttpRequestHandler
+  File "/Users/yigod/.idapro/plugins/ida_mcp/zeromcp/__init__.py", line 3, in <module>
+    from .mcp import McpRpcRegistry, McpToolError, McpServer, McpHttpRequestHandler
+  File "/Users/yigod/.idapro/plugins/ida_mcp/zeromcp/mcp.py", line 132
+    match urlparse(self.path).path:
+          ^
+SyntaxError: invalid syntax
+/Users/yigod/brc4/recovered/xmodlib/src/inject/ida_decompile.py:24: DeprecationWarning: get_func() is deprecated, use get_func_start or get_func_entry_info()
+  f = ida_funcs.get_func(ea)

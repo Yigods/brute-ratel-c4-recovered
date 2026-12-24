@@ -1,0 +1,13 @@
+# macOS metadata
+.DS_Store
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Build outputs (regenerate with make all / make client)
+/server/brute-ratel
+/client/qt/commander
+/client/qt/build/
+/verify/verify
+/verify/tools/pdump/pdump

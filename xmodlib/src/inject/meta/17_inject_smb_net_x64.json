@@ -1,0 +1,30 @@
+{
+ "source_pe": "17_inject_smb_net_x64.exe",
+ "image_base": 268435456,
+ "total_functions": 221,
+ "decompiled_functions": 217,
+ "fallback_disassembly_functions": 4,
+ "fallback": [
+  {
+   "ea": 268443040,
+   "name": "sub_10001DA0",
+   "size": 32
+  },
+  {
+   "ea": 268444144,
+   "name": "sub_100021F0",
+   "size": 104
+  },
+  {
+   "ea": 268448880,
+   "name": "sub_10003470",
+   "size": 93
+  },
+  {
+   "ea": 268462896,
+   "name": "sub_10006B30",
+   "size": 69
+  }
+ ],
+ "elapsed_sec": 1.84
+}

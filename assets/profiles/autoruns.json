@@ -1,0 +1,8 @@
+{
+    "autoruns": [
+        "sleep 0",
+        "set_child werfault.exe",
+        "pwd",
+        "userinfo"
+    ]
+}

@@ -1,0 +1,80 @@
+{
+ "source_pe": "10_inject_tcp_net_x86.exe",
+ "image_base": 268435456,
+ "total_functions": 169,
+ "decompiled_functions": 155,
+ "fallback_disassembly_functions": 14,
+ "fallback": [
+  {
+   "ea": 268439560,
+   "name": "sub_10001008",
+   "size": 10
+  },
+  {
+   "ea": 268439590,
+   "name": "sub_10001026",
+   "size": 10
+  },
+  {
+   "ea": 268439630,
+   "name": "sub_1000104E",
+   "size": 10
+  },
+  {
+   "ea": 268439640,
+   "name": "sub_10001058",
+   "size": 10
+  },
+  {
+   "ea": 268439660,
+   "name": "sub_1000106C",
+   "size": 10
+  },
+  {
+   "ea": 268439690,
+   "name": "sub_1000108A",
+   "size": 10
+  },
+  {
+   "ea": 268439720,
+   "name": "sub_100010A8",
+   "size": 10
+  },
+  {
+   "ea": 268439730,
+   "name": "sub_100010B2",
+   "size": 10
+  },
+  {
+   "ea": 268439810,
+   "name": "sub_10001102",
+   "size": 10
+  },
+  {
+   "ea": 268439820,
+   "name": "sub_1000110C",
+   "size": 10
+  },
+  {
+   "ea": 268439860,
+   "name": "sub_10001134",
+   "size": 10
+  },
+  {
+   "ea": 268445780,
+   "name": "sub_10002854",
+   "size": 969
+  },
+  {
+   "ea": 268466064,
+   "name": "sub_10007790",
+   "size": 1123
+  },
+  {
+   "ea": 268468088,
+   "name": "sub_10007F78",
+   "size": 589
+  }
+ ],
+ "elapsed_sec": 1.48
+}

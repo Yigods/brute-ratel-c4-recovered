@@ -1,0 +1,55 @@
+{
+ "source_pe": "13_inject_smb_x64.exe",
+ "image_base": 268435456,
+ "total_functions": 479,
+ "decompiled_functions": 470,
+ "fallback_disassembly_functions": 9,
+ "fallback": [
+  {
+   "ea": 268446144,
+   "name": "sub_100029C0",
+   "size": 28
+  },
+  {
+   "ea": 268457408,
+   "name": "sub_100055C0",
+   "size": 32
+  },
+  {
+   "ea": 268460048,
+   "name": "sub_10006010",
+   "size": 104
+  },
+  {
+   "ea": 268468032,
+   "name": "sub_10007F40",
+   "size": 93
+  },
+  {
+   "ea": 268509472,
+   "name": "sub_10012120",
+   "size": 69
+  },
+  {
+   "ea": 268558896,
+   "name": "sub_1001E230",
+   "size": 480
+  },
+  {
+   "ea": 268570896,
+   "name": "sub_10021110",
+   "size": 546
+  },
+  {
+   "ea": 268582400,
+   "name": "sub_10023E00",
+   "size": 689
+  },
+  {
+   "ea": 268592992,
+   "name": "sub_10026760",
+   "size": 162
+  }
+ ],
+ "elapsed_sec": 5.19
+}

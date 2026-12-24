@@ -1,0 +1,494 @@
+{
+ "266": [
+  "[*] Uptime: ",
+  " minutes"
+ ],
+ "1281": [
+  "[*] Clipboard:\\n"
+ ],
+ "1286": [
+  "[*] Token reverted"
+ ],
+ "1449": [
+  "[*] File copied: '",
+  "' => '"
+ ],
+ "1547": [
+  "[*] Idletime: ",
+  " minutes"
+ ],
+ "2310": [
+  "[-] No mounted drives",
+  "[*] Mounted drives:\\n"
+ ],
+ "4946": [
+  "[*] Connected to WMI namespace [",
+  "]:\\n\\n",
+  "  - %-45s: %s\\n"
+ ],
+ "5878": [
+  "[+] %-50s: %s\\n",
+  "[+] %-50s: %s\\n\\n",
+  "[*] Network Statistics:\\n\\n",
+  "Other<F1>;<F2>;<F3>;<F4>;<F5>;<F6>;<F7>;<F8>;<F9>;",
+  "Ethernet",
+  "TokenRing"
+ ],
+ "6868": [
+  "%-21s%-17s%-17s%-11s%-10s",
+  "[*] Routes:\\n\\n",
+  "\\n=========================================================================\\n",
+  "%-21s%-17s%-17s%-11s%-10s\\n"
+ ],
+ "10529": [
+  "sleep",
+  "[*] Sleep Interval: "
+ ],
+ "11247": [
+  "[-] No response from acl request",
+  "[+] Enumerating ACLs on Object: \\\"",
+  "  - %s:",
+  "[ALLOW:",
+  "[DENY:"
+ ],
+ "12810": [
+  "[*] Listing ",
+  "%-18s| %-6s| %-20s| %s",
+  "\\n========================================================================\\n",
+  "[*] Empty directory",
+  "%-18s| %-6s| %-20s| %s\\n",
+  "[-] %-30s: %-10s => '%s'\\n"
+ ],
+ "12873": [
+  "[*] Coffexec Output:\\n\\n",
+  "[-] Invalid architecture in COFF: ",
+  "[-] Cannot find symbol: "
+ ],
+ "13385": [
+  "ignore"
+ ],
+ "13665": [
+  "%-10s %s<Enter>;<Shift>;<Pause>;",
+  "[*] Active Application Windows:\\n\\n",
+  "\\n======================================================\\n",
+  "MSCTFIME UI",
+  "Default IME",
+  "%-10s %s\\n<Cancel>;<Select>;<Delete>;"
+ ],
+ "13932": [
+  "[*] Registry Enumeration:\\n\\n",
+  "[+] Total Keys: ",
+  "  - ",
+  "\\n[+] Total Values: ",
+  "  - %-30s: %s\\n"
+ ],
+ "14334": [
+  "[+] File uploaded to host '%s' => %s\\n",
+  "[*] PsExec Output:\\n",
+  "  - Service '%s' created\\n",
+  "  - Service started successfully"
+ ],
+ "14609": [
+  "[*] Directory changed to: "
+ ],
+ "14771": [
+  "[*] Network Statistics:\\n\\n%-10s %-25s %-25s %-20s %-10s %s",
+  "\\n",
+  "===========================================================================================================\\n",
+  "%-10s %-25s %-25s %-20s %-10s %s\\n",
+  "LISTENING",
+  "0.0.0.0:0"
+ ],
+ "15033": [
+  "[-] Unreachable: ",
+  "[-] Cannot resolve: ",
+  "[*] %s => %s\\n",
+  "[+] TTL to %s => %s",
+  "[*] TTL to %s => %s"
+ ],
+ "15077": [
+  "[*] File: ",
+  "  - %-18s: %s\\n",
+  "[+] %-18s: %s\\n",
+  "  - %-18s: %s\\n\\n"
+ ],
+ "15149": [
+  "[*] Process created with PTH token: ",
+  ". You can grab the token from this process for lateral movement.",
+  "[*] Impersonated PTH token from PID: ",
+  ". This token is now active and also stored in token vault."
+ ],
+ "15266": [
+  "[*] SYS key: ",
+  "[+] SAM key: ",
+  "[+] User: ",
+  "[ntlm - old]\\n",
+  "[NTLM - ACTIVE]\\n",
+  "[lm - old]\\n"
+ ],
+ "15931": [
+  "[*] Service Diverted:\\n",
+  "[+] Original service binary path: ",
+  "[+] New service binary path: ",
+  "[+] Service started with new service binary path\\n",
+  "[+] Original service binary path restored\\n"
+ ],
+ "16120": [
+  "File Explorer connection dropped: ",
+  "ignore"
+ ],
+ "16341": [
+  "%-19s%-24s%s",
+  "[*] Arp Information:\\n\\n",
+  "\\n====================================================\\n"
+ ],
+ "17536": [
+  "[-] This host does not contain CLR v4 or v2",
+  "[-] This host does not contain CLR required by your PE",
+  "[*] Using Dotnet v4.0.30319:\\n\\n",
+  "[*] Using Dotnet v2.0.50727:\\n\\n",
+  "[*] Using Dotnet "
+ ],
+ "17601": [
+  "[-] No drivers found",
+  "[*] ",
+  " Drivers found:\\n\\n",
+  "[+] %-18s: %s\\n",
+  "  - %-18s: %s\\n",
+  "  - %-18s: %s\\n\\n"
+ ],
+ "18123": [
+  "[*] Token removed from Token Vault: '",
+  "[*] Directory removed: ",
+  "01-02-2006 15-04-05",
+  ".png",
+  "downloads/",
+  "Error writing to downloads directory: %v"
+ ],
+ "18514": [
+  "  - %-30s: %s\\n",
+  "[*] System Info:\\n\\n",
+  "Windows "
+ ],
+ "19772": [
+  "[*] Connected to SMB named pipe: "
+ ],
+ "21321": [
+  "[*] Enumerating shares on '",
+  "':\\n\\n",
+  "%-20s %-25s %s",
+  "\\n====================================================================================\\n",
+  "%-20s %-25s %s\\n",
+  "%-20s %-25s\\n"
+ ],
+ "22068": [
+  "[*] Service '%s' started on host '%s'"
+ ],
+ "22264": [
+  "[*] Impersonated '"
+ ],
+ "22438": [
+  "[*] Lookup: '%s' => %s"
+ ],
+ "22708": [
+  "[*] Services installed on '",
+  "':\\n\\n",
+  "[+] %-30s: %s\\n",
+  "  - %-30s: %s\\n"
+ ],
+ "22953": [
+  "[*] Users on '",
+  "':\\n\\n",
+  "%-30s%-25s%s",
+  "\\n===============================================================================\\n",
+  " hours ago",
+  "%-30s%-25s%s\\n"
+ ],
+ "22995": [
+  "SOCKS5-TCP-<>-ACCEPT-<>-%s:%s [%s]",
+  "Error writing socks5 proxyclient %s",
+  "sockettcp_send ",
+  "server<ALT>;<ESC>;<End>;<INS>;<F10>;<F11>;<F12>;<F13>;<F14>;<F15>;<F16>;<F17>;<F18>;<F19>;<F20>;<F21>;<F22>;<F23>;<F24>;",
+  "SOCKS4-TCP-<>-ACCEPT-<>-%s:%s [%s]",
+  "Error writing socks4 proxyclient %s"
+ ],
+ "22996": [
+  "SOCKS5-UDP-XX-DENIED-XX-%s:%s",
+  "Error parsing UDP source IP: %v",
+  "Error writing socks proxyclient %v",
+  "Proxyclient-::-CLOSED-::-%s:%s"
+ ],
+ "24895": [
+  "[*] Directory created: "
+ ],
+ "25286": [
+  "[+] %-30s: %s\\n",
+  "  - %-30s: %s\\n",
+  "  - %-30s: %s\\n\\n"
+ ],
+ "25553": [
+  "[*] Privilege Added"
+ ],
+ "29690": [
+  "[+] Service '%s' deleted on host '%s'\\n"
+ ],
+ "29740": [
+  "[*] Downloading: %s",
+  "[*] Download stopped: %s",
+  "[*] Download complete: %s"
+ ],
+ "31093": [
+  "ignore",
+  "01-01-1970 00:00:00",
+  "Never expires",
+  "PasswordExpiry",
+  "[+] %-35s: %s\\n",
+  "showInAdvancedViewOnly"
+ ],
+ "33176": [
+  "[-] Cannot connect to Domain",
+  "[*] DCSync: %s\\n========================================|\\n",
+  "[+] %-25s: %s\\n",
+  "  - %-25s: %s\\n",
+  "creduser",
+  "NTLM"
+ ],
+ "33947": [
+  "[*] File moved: '",
+  "' => '"
+ ],
+ "34037": [
+  "[*] PID (runas): "
+ ],
+ "36077": [
+  "[-] No response from memexec",
+  "[*] Response from memexec:\\n\\n"
+ ],
+ "36537": [
+  "[*] Active sessions on host ",
+  "[+] %-15s: %s\\n",
+  "[+] %-15s: %s seconds\\n",
+  "[-] No active sessions on: "
+ ],
+ "37123": [
+  "[*] Workstation locked"
+ ],
+ "37349": [
+  "[*] Scanning ",
+  "):\\n\\n",
+  "[+] port %s/open\\n",
+  "[+] port %s/closed\\n",
+  "[*] Scan complete",
+  "[-] Unable to resolve "
+ ],
+ "37476": [
+  "[*] %s modules loaded in process '%s':\\n\\n",
+  "[+] %-15s: %s\\n",
+  "  - %-15s: %s\\n",
+  "  - %-15s: %s\\n\\n"
+ ],
+ "37865": [
+  "[*] File wiped securely: "
+ ],
+ "39321": [
+  "[-] HRESULT/NTSTATUS Error: ",
+  "\\n",
+  " [NOTE]: Use the Microsoft Error Lookup Tool to checkout the error: https://learn.microsoft.com/",
+  "en-us/windows/win32/debug/system-error-code-lookup-toolE",
+  "[-] GetLastError: "
+ ],
+ "39417": [],
+ "39529": [
+  "[-] Duplicate TCP listener. Change the listener name and port",
+  "[*] '%s' connected to TCP listener '%s'",
+  "[-] Disconnected: %s",
+  "[-] Dropped: %s",
+  "[-] Stopped TCP listener: %s",
+  "[*] Started TCP listener: "
+ ],
+ "39606": [
+  "[+] %-15s: %s\\n",
+  "UNKNOWN",
+  "DISABLED",
+  "QUEUED(NONE)(DENY)(FULL)(READ)DELETE",
+  "READY",
+  "RUNNING(WRITE)(ALLOW)"
+ ],
+ "39609": [
+  "[*] Password Policy on host '",
+  "':\\n\\n",
+  "[+] %-30s: %s\\n",
+  "Never",
+  " seconds",
+  "[+] %-30s: %s minutes\\n"
+ ],
+ "39614": [
+  "[*] Active Sessions:\\n\\n",
+  "[+] Session ID ",
+  " => "
+ ],
+ "39649": [
+  "[*] Preview of file '",
+  "':\\n\\n"
+ ],
+ "40154": [
+  "[*] Username: ",
+  "\\n[+] Password: "
+ ],
+ "40162": [
+  "[-] No response from curl request"
+ ],
+ "40764": [
+  "[*] Current working directory: "
+ ],
+ "41235": [
+  "[*] Uploaded file '",
+  "' of ",
+  " bytes"
+ ],
+ "41261": [
+  "#",
+  "+",
+  "[*] Keylogger started",
+  "[*] Keylogger output:\\n\\n"
+ ],
+ "41945": [
+  "[-] Crisis Monitor stopped",
+  "[+] Crisis Monitor started",
+  "%s [CM] AC Power ",
+  "Disconnected: ",
+  "Connected: ",
+  "% Remaining\\n"
+ ],
+ "41970": [
+  "[+] Drive mounted",
+  "[+] Drive unmounted",
+  "[*] Impersonated 'NT AUTHORITY\\\\SYSTEM'",
+  "[*] Executed process with duplicated 'NT AUTHORITY\\\\SYSTEM' token [%s] => %s",
+  "[*] Process '%s' [%s:%s] created with spoofed PPID: %s",
+  "[*] Suspended process '%s' [%s:%s] created"
+ ],
+ "42708": [
+  "[*] Task-",
+  " [Thread: "
+ ],
+ "43459": [],
+ "43492": [
+  "[*] Alertable thread: ",
+  "[-] No Alertable threads",
+  "[+] %-15s: 0x%s\\n",
+  "[+] %-15s: %s\\n",
+  "[-] Error - invalid task"
+ ],
+ "46034": [
+  "[*] Service '",
+  "' stop requested on '",
+  "' (Confirm whether the service is stopped using 'scquery')"
+ ],
+ "46904": [
+  "[*] DNS cache is empty",
+  "[*] DNS Cache:\\n\\n",
+  "  - "
+ ],
+ "47588": [
+  "[-] SPN Not found: ",
+  "[-] Invalid SPN: ",
+  "[+] SPN: WRITE_DAC",
+  "[+] Ticket: "
+ ],
+ "47841": [
+  "[+] Process ID: ",
+  "  - Thread ID: ",
+  "  - Thread Handle: 0x",
+  "  - ",
+  " -> ",
+  "  - Suspend Count: "
+ ],
+ "49387": [
+  "[*] Process Killed: "
+ ],
+ "52195": [
+  "[-] Host is not connected to domain",
+  "[+] %-50s: %s\\n",
+  "[+] %-50s: %s (%s)\\n",
+  "[+] Domain Password Policy:\\n",
+  "  - %-50s: %s\\n",
+  "[+] Account Lockout Policy:\\n"
+ ],
+ "53438": [
+  "[*] Shell executed process [%s] => %s"
+ ],
+ "53747": [
+  "Connection closed from client (rportfwd) [",
+  "sockettcp_send ",
+  "server<ALT>;<ESC>;<End>;<INS>;<F10>;<F11>;<F12>;<F13>;<F14>;<F15>;<F16>;<F17>;<F18>;<F19>;<F20>;<F21>;<F22>;<F23>;<F24>;",
+  "Connection closed from server (rportfwd) [",
+  "Error connecting (rportfwd) ",
+  "[*] Port forward => %s (%s)"
+ ],
+ "53987": [],
+ "54193": [
+  "[*] Created process in namespace: '"
+ ],
+ "54335": [],
+ "55355": [
+  "[*] Hooked: 0x"
+ ],
+ "55719": [
+  "[*] CoffExec Arguments Updated",
+  "[-] Child process for fork and run is not configured"
+ ],
+ "58097": [],
+ "58573": [
+  "[*] Thread Enumeration:\\n",
+  "\\n[+] Process ID: %s | Process Name: %s",
+  "\\n====================================================\\n",
+  "%-10s|%-20s|%s",
+  "%-10s|%-20s|%s\\n"
+ ],
+ "59265": [
+  "[*] Added to Token Vault: '",
+  "'\\n[+] Use the 'impersonate' command to impersonate this user's token"
+ ],
+ "59507": [
+  "[*] Installed Applications:\\n\\n",
+  "  - "
+ ],
+ "59799": [
+  "[+] Service '%s' created on host '%s'\\n",
+  "[+] Service started successfully",
+  "[-] Unable to start the service"
+ ],
+ "60130": [
+  "[*] Imported powershell module of ",
+  " bytes"
+ ],
+ "60914": [
+  "[-] Task not found",
+  "[*] Stop Requested for Task-"
+ ],
+ "61861": [
+  "[+] Memory dump downloaded",
+  "[+] Captured process handle (PID: ",
+  "[+] Cloaking memory dump\\n",
+  "[+] Memory dump size: ",
+  " Mb\\n",
+  "[+] Downloading dump. This might take a while...\\n"
+ ],
+ "62424": [
+  "%-12s | %-8s | %-35s | %s",
+  "\\n=========================================================================\\n",
+  "[*] Remote Process Enumeration For: '",
+  "[+] Process Count: ",
+  "[-] No response from: '",
+  "%-12s | %-8s | %-35s | %s\\n"
+ ],
+ "65103": [
+  "[*] Userinfo:\\n\\n",
+  "[+] User: ",
+  "[+] SID: ",
+  "[-] Elevated Privileges: False\\n",
+  "[+] Elevated Privileges: True\\n",
+  "%-20s%s"
+ ]
+}

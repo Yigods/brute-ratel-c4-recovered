@@ -1,0 +1,15 @@
+{
+ "source_pe": "03_inject_http_min_x64.exe",
+ "image_base": 268435456,
+ "total_functions": 247,
+ "decompiled_functions": 246,
+ "fallback_disassembly_functions": 1,
+ "fallback": [
+  {
+   "ea": 268505728,
+   "name": "sub_10011280",
+   "size": 162
+  }
+ ],
+ "elapsed_sec": 2.28
+}

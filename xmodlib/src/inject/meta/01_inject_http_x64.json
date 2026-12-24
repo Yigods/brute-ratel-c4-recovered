@@ -1,0 +1,35 @@
+{
+ "source_pe": "01_inject_http_x64.exe",
+ "image_base": 268435456,
+ "total_functions": 484,
+ "decompiled_functions": 479,
+ "fallback_disassembly_functions": 5,
+ "fallback": [
+  {
+   "ea": 268446704,
+   "name": "sub_10002BF0",
+   "size": 28
+  },
+  {
+   "ea": 268567024,
+   "name": "sub_100201F0",
+   "size": 480
+  },
+  {
+   "ea": 268579024,
+   "name": "sub_100230D0",
+   "size": 546
+  },
+  {
+   "ea": 268590528,
+   "name": "sub_10025DC0",
+   "size": 689
+  },
+  {
+   "ea": 268601120,
+   "name": "sub_10028720",
+   "size": 162
+  }
+ ],
+ "elapsed_sec": 5.47
+}

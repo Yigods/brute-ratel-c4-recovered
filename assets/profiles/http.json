@@ -1,0 +1,43 @@
+{
+    "listeners": {
+        "test-c2": {
+            "append": "\"}",
+            "append_response": "\"}",
+            "auth_count": 1,
+            "auth_type": false,
+            "c2_authkeys": [
+                "password"
+            ],
+            "c2_uri": [
+                "test.asp"
+            ],
+            "die_offline": true,
+            "empty_response": "{\"HTTP\":\"SUCCESS\"}",
+            "request_headers": {
+                "content-type": "application/octet",
+                "referrer": "google.com"
+            },
+            "response_headers": {
+                "X-Backend-Server": "developer1.sec3912.scl3.mozilla.com",
+                "X-Cache-Info": "not cacheable; meta data too large"
+            },
+            "host": "172.16.219.1",
+            "is_random": true,
+            "os_type": "windows",
+            "port": "8080",
+            "prepend": "{\"cookie\":\"",
+            "prepend_response": "{\"blob\":\"",
+            "rotational_host": "172.16.219.1",
+            "ssl": true,
+            "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.93 Safari/537.36",
+            "stomp": "chakra.dll",
+            "sleep": 1,
+            "delay_exec": 200,
+            "jitter": 0,
+            "obfsleep": "Pooling-1",
+            "data_encoding": "Base64",
+            "fallback": "fallback-c2",
+            "fallback_counter": 3
+        }
+    }
+}

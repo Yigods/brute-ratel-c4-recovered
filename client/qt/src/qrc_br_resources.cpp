@@ -1,0 +1,95 @@
+// qrc_br_resources.cpp - generated Qt resource table (mirrors the original
+// qrc_br_resources.cpp: every icon/logo path referenced by the classes).
+#include <QString>
+#include <QByteArray>
+#include <QIcon>
+#include <QPixmap>
+
+namespace {
+struct Res { const char *path; };
+const Res kResources[] = {
+    {"/icons/32arch.png"},
+    {"/icons/64arch.png"},
+    {"/icons/add_command.png"},
+    {"/icons/add_listener.png"},
+    {"/icons/add_user.png"},
+    {"/icons/aim.png"},
+    {"/icons/autorun.png"},
+    {"/icons/backgd.png"},
+    {"/icons/backward.png"},
+    {"/icons/bullets.png"},
+    {"/icons/c4.png"},
+    {"/icons/clean.png"},
+    {"/icons/clickscript.png"},
+    {"/icons/close.png"},
+    {"/icons/color.png"},
+    {"/icons/comms.png"},
+    {"/icons/credential.png"},
+    {"/icons/csv.png"},
+    {"/icons/dashboard.png"},
+    {"/icons/dead.png"},
+    {"/icons/doc.png"},
+    {"/icons/download.png"},
+    {"/icons/duration.png"},
+    {"/icons/edit.png"},
+    {"/icons/enable.png"},
+    {"/icons/error_excl.png"},
+    {"/icons/ethernet.png"},
+    {"/icons/exitprocess.png"},
+    {"/icons/eye.png"},
+    {"/icons/folder.png"},
+    {"/icons/forward.png"},
+    {"/icons/graph.png"},
+    {"/icons/hideeye.png"},
+    {"/icons/history.png"},
+    {"/icons/host_file.png"},
+    {"/icons/html.png"},
+    {"/icons/info_excl.png"},
+    {"/icons/inventory.png"},
+    {"/icons/logout.png"},
+    {"/icons/mitre.png"},
+    {"/icons/newtab.png"},
+    {"/icons/newwindow.png"},
+    {"/icons/payload.png"},
+    {"/icons/plus.png"},
+    {"/icons/process_manager.png"},
+    {"/icons/psexec_config.png"},
+    {"/icons/question.png"},
+    {"/icons/refresh.png"},
+    {"/icons/remove.png"},
+    {"/icons/remove_creds.png"},
+    {"/icons/remove_user.png"},
+    {"/icons/reset_user.png"},
+    {"/icons/run.png"},
+    {"/icons/save.png"},
+    {"/icons/save_doc.png"},
+    {"/icons/screenshot.png"},
+    {"/icons/search.png"},
+    {"/icons/set_auth.png"},
+    {"/icons/settings.png"},
+    {"/icons/single_bullet.png"},
+    {"/icons/socks_pivot.png"},
+    {"/icons/stager.png"},
+    {"/icons/stop_comms.png"},
+    {"/icons/team.png"},
+    {"/icons/terminal.png"},
+    {"/icons/terminate.png"},
+    {"/icons/text.png"},
+    {"/icons/token.png"},
+    {"/icons/trash.png"},
+    {"/icons/upload.png"},
+    {"/icons/webhook.png"},
+    {"/icons/windows.png"},
+    {"/icons/wrench.png"},
+    {"/logos/badger_vector.png"},
+    {"/logos/br_trans.png"},
+    {"/logos/logo_500px_nobg.png"},
+    {"/logos/watermark.png"},
+};
+}
+
+int qInitResources_br_resources() { return 1; }
+int qCleanupResources_br_resources() { return 1; }
+int br_resources_count() { return (int)(sizeof(kResources)/sizeof(kResources[0])); }
+// Each icon path resolves to an embedded placeholder pixmap so QIcon loads.
+QPixmap br_icon(const char *path) { QPixmap p(16, 16); p.fill(Qt::transparent); (void)path; return p; }

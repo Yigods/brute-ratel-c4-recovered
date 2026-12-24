@@ -1,0 +1,313 @@
+{
+ "file_size": 4809744,
+ "header_size": 16,
+ "xor_key": "1710612b40512747",
+ "decoded_size": 4809728,
+ "record_table_sum": 4809533,
+ "modules": [
+  {
+   "index": 0,
+   "name": "inject_http",
+   "arch": "x86",
+   "start": 0,
+   "size": 214016,
+   "file": "modules/00_inject_http_x86.bin"
+  },
+  {
+   "index": 1,
+   "name": "inject_http",
+   "arch": "x64",
+   "start": 214016,
+   "size": 240128,
+   "file": "modules/01_inject_http_x64.bin"
+  },
+  {
+   "index": 2,
+   "name": "inject_http_min",
+   "arch": "x86",
+   "start": 454144,
+   "size": 83968,
+   "file": "modules/02_inject_http_min_x86.bin"
+  },
+  {
+   "index": 3,
+   "name": "inject_http_min",
+   "arch": "x64",
+   "start": 538112,
+   "size": 96768,
+   "file": "modules/03_inject_http_min_x64.bin"
+  },
+  {
+   "index": 4,
+   "name": "inject_http_net",
+   "arch": "x86",
+   "start": 634880,
+   "size": 75264,
+   "file": "modules/04_inject_http_net_x86.bin"
+  },
+  {
+   "index": 5,
+   "name": "inject_http_net",
+   "arch": "x64",
+   "start": 710144,
+   "size": 88576,
+   "file": "modules/05_inject_http_net_x64.bin"
+  },
+  {
+   "index": 6,
+   "name": "inject_tcp",
+   "arch": "x86",
+   "start": 798720,
+   "size": 205312,
+   "file": "modules/06_inject_tcp_x86.bin"
+  },
+  {
+   "index": 7,
+   "name": "inject_tcp",
+   "arch": "x64",
+   "start": 1004032,
+   "size": 231424,
+   "file": "modules/07_inject_tcp_x64.bin"
+  },
+  {
+   "index": 8,
+   "name": "inject_tcp_min",
+   "arch": "x86",
+   "start": 1235456,
+   "size": 75264,
+   "file": "modules/08_inject_tcp_min_x86.bin"
+  },
+  {
+   "index": 9,
+   "name": "inject_tcp_min",
+   "arch": "x64",
+   "start": 1310720,
+   "size": 87552,
+   "file": "modules/09_inject_tcp_min_x64.bin"
+  },
+  {
+   "index": 10,
+   "name": "inject_tcp_net",
+   "arch": "x86",
+   "start": 1398272,
+   "size": 54784,
+   "file": "modules/10_inject_tcp_net_x86.bin"
+  },
+  {
+   "index": 11,
+   "name": "inject_tcp_net",
+   "arch": "x64",
+   "start": 1453056,
+   "size": 79872,
+   "file": "modules/11_inject_tcp_net_x64.bin"
+  },
+  {
+   "index": 12,
+   "name": "inject_smb",
+   "arch": "x86",
+   "start": 1532928,
+   "size": 205824,
+   "file": "modules/12_inject_smb_x86.bin"
+  },
+  {
+   "index": 13,
+   "name": "inject_smb",
+   "arch": "x64",
+   "start": 1738752,
+   "size": 231936,
+   "file": "modules/13_inject_smb_x64.bin"
+  },
+  {
+   "index": 14,
+   "name": "inject_smb_min",
+   "arch": "x86",
+   "start": 1970688,
+   "size": 75264,
+   "file": "modules/14_inject_smb_min_x86.bin"
+  },
+  {
+   "index": 15,
+   "name": "inject_smb_min",
+   "arch": "x64",
+   "start": 2045952,
+   "size": 88064,
+   "file": "modules/15_inject_smb_min_x64.bin"
+  },
+  {
+   "index": 16,
+   "name": "inject_smb_net",
+   "arch": "x86",
+   "start": 2134016,
+   "size": 55296,
+   "file": "modules/16_inject_smb_net_x86.bin"
+  },
+  {
+   "index": 17,
+   "name": "inject_smb_net",
+   "arch": "x64",
+   "start": 2189312,
+   "size": 80384,
+   "file": "modules/17_inject_smb_net_x64.bin"
+  },
+  {
+   "index": 18,
+   "name": "psreflect",
+   "arch": "x86",
+   "start": 2269696,
+   "size": 30208,
+   "file": "modules/18_psreflect_x86.bin"
+  },
+  {
+   "index": 19,
+   "name": "psreflect",
+   "arch": "x64",
+   "start": 2299904,
+   "size": 34816,
+   "file": "modules/19_psreflect_x64.bin"
+  },
+  {
+   "index": 20,
+   "name": "sharpreflect",
+   "arch": "x86",
+   "start": 2334720,
+   "size": 9216,
+   "file": "modules/20_sharpreflect_x86.bin"
+  },
+  {
+   "index": 21,
+   "name": "sharpreflect",
+   "arch": "x64",
+   "start": 2343936,
+   "size": 10240,
+   "file": "modules/21_sharpreflect_x64.bin"
+  },
+  {
+   "index": 22,
+   "name": "mimikatz",
+   "arch": "x86",
+   "start": 2354176,
+   "size": 1039872,
+   "file": "modules/22_mimikatz_x86.bin"
+  },
+  {
+   "index": 23,
+   "name": "mimikatz",
+   "arch": "x64",
+   "start": 3394048,
+   "size": 1250816,
+   "file": "modules/23_mimikatz_x64.bin"
+  },
+  {
+   "index": 24,
+   "name": "dllbase_o",
+   "arch": "x86",
+   "start": 4644864,
+   "size": 4428,
+   "file": "modules/24_dllbase_o_x86.bin"
+  },
+  {
+   "index": 25,
+   "name": "dllbase_o",
+   "arch": "x64",
+   "start": 4649292,
+   "size": 7823,
+   "file": "modules/25_dllbase_o_x64.bin"
+  },
+  {
+   "index": 26,
+   "name": "svcbase_o",
+   "arch": "x86",
+   "start": 4657115,
+   "size": 6898,
+   "file": "modules/26_svcbase_o_x86.bin"
+  },
+  {
+   "index": 27,
+   "name": "svcbase_o",
+   "arch": "x64",
+   "start": 4664013,
+   "size": 11376,
+   "file": "modules/27_svcbase_o_x64.bin"
+  },
+  {
+   "index": 28,
+   "name": "stage_zero_rtl",
+   "arch": "x64",
+   "start": 4675389,
+   "size": 16064,
+   "file": "modules/28_stage_zero_rtl_x64.bin"
+  },
+  {
+   "index": 29,
+   "name": "stage_zero_rtl",
+   "arch": "x86",
+   "start": 4691453,
+   "size": 10160,
+   "file": "modules/29_stage_zero_rtl_x86.bin"
+  },
+  {
+   "index": 30,
+   "name": "stage_zero_wait",
+   "arch": "x64",
+   "start": 4701613,
+   "size": 16112,
+   "file": "modules/30_stage_zero_wait_x64.bin"
+  },
+  {
+   "index": 31,
+   "name": "stage_zero_wait",
+   "arch": "x86",
+   "start": 4717725,
+   "size": 10224,
+   "file": "modules/31_stage_zero_wait_x86.bin"
+  },
+  {
+   "index": 32,
+   "name": "stage_core_rtl",
+   "arch": "x64",
+   "start": 4727949,
+   "size": 13744,
+   "file": "modules/32_stage_core_rtl_x64.bin"
+  },
+  {
+   "index": 33,
+   "name": "stage_core_rtl",
+   "arch": "x86",
+   "start": 4741693,
+   "size": 11024,
+   "file": "modules/33_stage_core_rtl_x86.bin"
+  },
+  {
+   "index": 34,
+   "name": "stage_core_wait",
+   "arch": "x64",
+   "start": 4752717,
+   "size": 13792,
+   "file": "modules/34_stage_core_wait_x64.bin"
+  },
+  {
+   "index": 35,
+   "name": "stage_core_wait",
+   "arch": "x86",
+   "start": 4766509,
+   "size": 11072,
+   "file": "modules/35_stage_core_wait_x86.bin"
+  },
+  {
+   "index": 36,
+   "name": "stage_core_stealth_rtl",
+   "arch": "x64",
+   "start": 4777581,
+   "size": 15952,
+   "file": "modules/36_stage_core_stealth_rtl_x64.bin"
+  },
+  {
+   "index": 37,
+   "name": "stage_core_stealth_wait",
+   "arch": "x64",
+   "start": 4793533,
+   "size": 16000,
+   "file": "modules/37_stage_core_stealth_wait_x64.bin"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "source_pe": "07_inject_tcp_x64.exe",
+ "image_base": 268435456,
+ "total_functions": 478,
+ "decompiled_functions": 473,
+ "fallback_disassembly_functions": 5,
+ "fallback": [
+  {
+   "ea": 268446160,
+   "name": "sub_100029D0",
+   "size": 28
+  },
+  {
+   "ea": 268558496,
+   "name": "sub_1001E0A0",
+   "size": 480
+  },
+  {
+   "ea": 268570496,
+   "name": "sub_10020F80",
+   "size": 546
+  },
+  {
+   "ea": 268582000,
+   "name": "sub_10023C70",
+   "size": 689
+  },
+  {
+   "ea": 268592592,
+   "name": "sub_100265D0",
+   "size": 162
+  }
+ ],
+ "elapsed_sec": 5.03
+}

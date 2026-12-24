@@ -1,0 +1,308 @@
+{
+ "add_uri": [
+  {
+   "access": true,
+   "status": false,
+   "task": 9
+  }
+ ],
+ "create_listener": [
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "listeners": {
+    "listener1": {
+     "auth_count": 1,
+     "auth_type": true,
+     "c2_authkeys": [
+      "abc"
+     ],
+     "c2_uri": [
+      "/"
+     ],
+     "data_encoding": "base64",
+     "delay_exec": 0,
+     "die_offline": false,
+     "host": "0.0.0.0",
+     "is_random": false,
+     "jitter": 20,
+     "obfsleep": "0",
+     "os_type": "windows",
+     "port": "8585",
+     "rotational_host": "",
+     "sleep": 10,
+     "ssl": false,
+     "useragent": "Mozilla/5.0"
+    }
+   },
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  }
+ ],
+ "get_stage": [
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "build": true,
+   "save_path": "/tmp/stage.bin",
+   "stage": "/OiCAAAAYInlMcBki1AwKXNkXDp8bX0wAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAACoAAAAqAAAAIAAAACAAAAAAAAAAi6FmWsIYSQUvBFsY3bnw/KLjRFYOrYa/qutzvf4gAAAA",
+   "status": true,
+   "task": 40
+  }
+ ],
+ "list_after_stop": [
+  {
+   "access": true,
+   "listeners": {},
+   "status": true,
+   "task": 8
+  }
+ ],
+ "list_hosted": [
+  {
+   "access": true,
+   "hosted": {},
+   "status": true,
+   "task": 11
+  }
+ ],
+ "list_listeners": [
+  {
+   "access": true,
+   "listeners": {
+    "listener1": {
+     "auth_count": 1,
+     "auth_type": true,
+     "c2_authkeys": [
+      "abc"
+     ],
+     "c2_uri": [
+      "/"
+     ],
+     "data_encoding": "base64",
+     "delay_exec": 0,
+     "die_offline": false,
+     "host": "0.0.0.0",
+     "is_random": false,
+     "jitter": 20,
+     "obfsleep": "0",
+     "os_type": "windows",
+     "port": "8585",
+     "rotational_host": "",
+     "sleep": 10,
+     "ssl": false,
+     "useragent": "Mozilla/5.0"
+    }
+   },
+   "status": true,
+   "task": 8
+  }
+ ],
+ "payloadgen": [
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "payload_arch": "x64",
+   "payload_config_name": "listener1",
+   "payload_data": "/OiCAAAAYInlMcBki1AwaSVwdXEpQG4wAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAACoAAAA0AAAAIAAAACAAAAAGAAAAZGd1YzAyi6FmWsIYSQUvBFsY3bnw/KLjRFYOrYa/qutzvf4gAAAAMHg0NSwgMHg0NCwgMHgzNCwgMHg0OCwgMHg0YywgMHg1MywgMHgzNywgMHg0OQ==",
+   "payload_type": "shellcode",
+   "save_path": "/tmp/payload_shellcode.bin",
+   "status": true,
+   "task": 36
+  },
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "payload_arch": "x64",
+   "payload_config_name": "listener1",
+   "payload_data": "/OiCAAAAYInlMcBki1AwIy96bS51KmwwAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAACoAAAA0AAAAIAAAACAAAAAGAAAAZGd1YzAyi6FmWsIYSQUvBFsY3bnw/KLjRFYOrYa/qutzvf4gAAAA",
+   "payload_type": "exe",
+   "save_path": "/tmp/payload_exe.bin",
+   "status": true,
+   "task": 36
+  },
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "payload_arch": "x64",
+   "payload_config_name": "listener1",
+   "payload_data": "/OiCAAAAYInlMcBki1AwIiglZig/JikwAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAACoAAAA0AAAAIAAAACAAAAAGAAAAZGd1YzAyi6FmWsIYSQUvBFsY3bnw/KLjRFYOrYa/qutzvf4gAAAA",
+   "payload_type": "dll",
+   "save_path": "/tmp/payload_dll.bin",
+   "status": true,
+   "task": 36
+  },
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "payload_arch": "x64",
+   "payload_config_name": "listener1",
+   "payload_data": "/OiCAAAAYInlMcBki1AwPip7ISkmIiowAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAACoAAAA0AAAAIAAAACAAAAAGAAAAZGd1YzAyi6FmWsIYSQUvBFsY3bnw/KLjRFYOrYa/qutzvf4gAAAA",
+   "payload_type": "service_exe",
+   "save_path": "/tmp/payload_service_exe.bin",
+   "status": true,
+   "task": 36
+  }
+ ],
+ "set_payload_config": [
+  {
+   "access": true,
+   "payload_config": {
+    "listener1": {
+     "auth_count": 1,
+     "auth_type": true,
+     "c2_authkeys": [
+      "abc"
+     ],
+     "c2_uri": [
+      "/"
+     ],
+     "data_encoding": "base64",
+     "delay_exec": 0,
+     "die_offline": false,
+     "host": "0.0.0.0",
+     "is_random": false,
+     "jitter": 20,
+     "obfsleep": "0",
+     "os_type": "windows",
+     "port": "8585",
+     "rotational_host": "",
+     "sleep": 10,
+     "ssl": false,
+     "stager": "p1",
+     "useragent": "Mozilla/5.0"
+    },
+    "p1": {
+     "append": "",
+     "c2_auth": "auth123",
+     "c2_uri": [
+      "api",
+      "docs"
+     ],
+     "die_offline": false,
+     "host": "127.0.0.1",
+     "port": "8443",
+     "prepend": "",
+     "request_headers": {
+      "Content-Type": "text/html"
+     },
+     "ssl": false,
+     "type": "HTTP",
+     "useragent": "Mozilla/5.0"
+    }
+   },
+   "show": {
+    "append": "",
+    "c2_auth": "auth123",
+    "c2_uri": [
+     "api",
+     "docs"
+    ],
+    "die_offline": false,
+    "host": "127.0.0.1",
+    "port": "8443",
+    "prepend": "",
+    "request_headers": {
+     "Content-Type": "text/html"
+    },
+    "ssl": false,
+    "type": "HTTP",
+    "useragent": "Mozilla/5.0"
+   },
+   "status": true,
+   "task": 30
+  }
+ ],
+ "set_stage": [
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "listener_name": "listener1",
+   "remove": false,
+   "status": true,
+   "task": 41
+  }
+ ],
+ "stop_listener": [
+  {
+   "access": true,
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "listeners": {},
+   "status": true,
+   "task": 24
+  },
+  {
+   "access": true,
+   "listener": "listener1",
+   "status": true,
+   "task": 7
+  }
+ ]
+}

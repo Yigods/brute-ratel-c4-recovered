@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brute Ratel v2.1.2 - reconstruction report</title>
+<style>
+  :root { color-scheme: dark light; }
+  * { box-sizing: border-box; }
+  html { background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+  body { margin: 0; }
+  .wrap { display: flex; flex-direction: column; gap: 18px; padding: 4px 0 8px; }
+  h1 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .09em; color: var(--muted-foreground); margin: 0 0 10px; }
+  p, li, td, th { font-size: 13.5px; line-height: 1.55; }
+  p { margin: 0 0 8px; }
+  .lede { color: var(--muted-foreground); max-width: 62ch; }
+  .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .card { border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; }
+  .kpi { font-variant-numeric: tabular-nums; font-size: 26px; font-weight: 650; letter-spacing: -0.02em; }
+  .ok { color: var(--success); }
+  .warn { color: var(--warning); }
+  .dim { color: var(--muted-foreground); }
+  code, .mono { font-family: var(--font-mono); font-size: 12px; }
+  code { background: var(--code-background); color: var(--code-foreground); padding: 1px 5px; border-radius: 4px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-weight: 600; color: var(--muted-foreground); border-bottom: 1px solid var(--border); padding: 6px 4px; }
+  td { border-bottom: 1px solid var(--border); padding: 6px 4px; vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  .bar { height: 6px; border-radius: 3px; background: var(--secondary); overflow: hidden; margin-top: 6px; }
+  .bar > i { display: block; height: 100%; background: var(--success); }
+  ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 5px; }
+  .two { display: grid; gap: 12px; grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 900px) { .two { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <h1>Brute Ratel C4 v2.1.2 — binary → source reconstruction</h1>
+    <p class="lede">UPX unpack, Go pclntab recovery, IDA/Hex-Rays over all 503 application
+    functions, PyInstaller extraction, and a differential test harness that runs the
+    original and the rebuilt server side by side.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="kpi ok">0</div>
+      <div class="dim">structural diffs across 28 websocket tasks + 6 HTTP probes</div>
+      <div class="bar"><i style="width:100%"></i></div>
+    </div>
+    <div class="card">
+      <div class="kpi">503</div>
+      <div class="dim">application functions decompiled (482 symbols mapped to file:line)</div>
+    </div>
+    <div class="card">
+      <div class="kpi">12</div>
+      <div class="dim">original source files recovered — names, line order, structs, strings</div>
+    </div>
+    <div class="card">
+      <div class="kpi">3/3</div>
+      <div class="dim">krb5decoder etypes byte-identical (rebuilt Python source)</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>What the targets turned out to be</h2>
+    <table>
+      <tr><th>artifact</th><th>finding</th><th>result</th></tr>
+      <tr><td class="mono">brute-ratel-linx64</td><td>UPX-packed Go 1.21.1 server (cgo, <code>-trimpath</code>)</td><td class="ok">unpacked → full pclntab → reconstructed</td></tr>
+      <tr><td class="mono">brute-ratel-armx64</td><td>same program for arm64</td><td class="ok">cross-check</td></tr>
+      <tr><td class="mono">krb5decoder</td><td>PyInstaller, Python 3.8, pyasn1</td><td class="ok">extracted + decompiled to runnable source</td></tr>
+      <tr><td class="mono">xmodlib.bin</td><td>XOR-obfuscated PE container (key <code>1710612b40512747</code>)</td><td class="ok">20 modules decoded</td></tr>
+      <tr><td class="mono">commander</td><td>Qt5 PIE, not stripped</td><td class="ok">2943 symbols, 55 classes → compilable Qt5 skeleton (<code>client/qt/</code>, moc + link OK)</td></tr>
+      <tr><td class="mono">adaptiveC2 / bofs / profiles</td><td>shipped as source</td><td class="ok">preserved in <code>assets/</code></td></tr>
+    </table>
+  </div>
+
+  <div class="two">
+    <div class="card">
+      <h2>Server reconstruction</h2>
+      <ul>
+        <li>protocol: HTTPS + gorilla websocket, JSON <code>{access,status,task,creds}</code></li>
+        <li>app tasks 0–64 with the original dispatch table and response shapes</li>
+        <li>login/session model <code>users[user]=[token,lastSeen]</code>, 32-char base32 tokens</li>
+        <li>157-command registry restored verbatim (<code>cmdmap.json</code>)</li>
+        <li>custom block cipher (AES tables + RC4), RC4 string obfuscation, <code>ifsc</code></li>
+        <li>HTTP/DNS listeners, chunked DNS A/TXT, stage builder, hosted files, hooks</li>
+        <li>SOCKS4a/5 proxy, AVI recorder, loggers, notify fan-out</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Builds from source</h2>
+      <ul>
+        <li><code>make server</code> → static linux/amd64 <code>server/brute-ratel</code> (Go 1.24 docker)</li>
+        <li><code>make client</code> → <code>client/qt/commander</code> (moc + Qt5 link, aarch64)</li>
+        <li><code>make client-check</code> → 55-class skeleton compile check</li>
+        <li><code>make verify</code> / <code>make pdump</code> / <code>make krb</code> / <code>make vet fmt</code></li>
+        <li>krb5decoder: <code>krb5decoder/krb5decoder.py</code> (pyasn1) · xmodlib: <code>xmodlib/modules/</code></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Verification harness</h2>
+      <ul>
+        <li>6 HTTP probes: 404 page, wrong admin pw, unknown operator, empty body, ws route</li>
+        <li>login + websocket bootstrap (init 0, serverconf 24, watchlist pushes)</li>
+        <li>13 read-only tasks, 15 mutating tasks (users, listeners, hosting)</li>
+        <li>key sets, order and content compared after noise normalisation</li>
+        <li>krb5: 3 generated tickets, output <code>diff</code> clean</li>
+        <li>run: <code>verify/run.sh</code> · transcripts: <code>verify/orig.json</code> / <code>rec.json</code></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Listener &amp; payload status</h2>
+    <table>
+      <tr><th>area</th><th>state</th></tr>
+      <tr><td>HTTP listener create / list / stop / edit, task-24 broadcasts, record fields, type validation</td><td class="ok">verified identical</td></tr>
+      <tr><td>payload-config store/merge, listener-profile auto-registration, stager toggle</td><td class="ok">verified identical</td></tr>
+      <tr><td>hosted URIs (success path), DNS listener traffic</td><td class="warn">in progress</td></tr>
+      <tr><td>payload length for all 16 types x HTTP/TCP/SMB (42/42 exact)</td><td class="ok">verified identical</td></tr>
+      <tr><td>payload frame bytes, immediates, module cipher, key placement, tail blocks</td><td class="ok">byte identical</td></tr>
+      <tr><td>argument-record body (RC4 key never stored — opaque in both)</td><td class="warn">opaque by design</td></tr>
+      <tr><td>mingw-compiled payload types 4/5/10, AVI frames, method bodies of the 55 generated Qt classes</td><td class="warn">open (Qt skeleton builds and links: <code>make client</code>)</td></tr>
+    </table>
+  </div>
+
+  <p class="dim mono">Everything lives in <code>recovered/</code> — see README.md and ANALYSIS.md.</p>
+</div>
+</body>
+</html>

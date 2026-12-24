@@ -1,0 +1,68 @@
+{
+ "reference_profile_args_len": 252,
+ "probe_results": {
+  "remove_useragent": -11,
+  "remove_c2_auth": -7,
+  "remove_obfsleep": 0,
+  "remove_uri_and_headers": -36,
+  "type_only": 189,
+  "prepend_100": 352,
+  "append_100": 352,
+  "uri_3_to_1_chars": 250,
+  "extra_header": 273
+ },
+ "note": "strings verbatim (no length prefix); obfsleep fixed width; uri entry = chars+1; header entry = chars+9; fixed constant part ~185 bytes incl. 40 byte sentinel table",
+ "field_semantics": {
+  "serialised": [
+   "type(enum1B)",
+   "port(u16)",
+   "obfsleep(enum)",
+   "data_encoding(enum)",
+   "host",
+   "c2_auth",
+   "useragent",
+   "prepend",
+   "append",
+   "prepend_response",
+   "append_response",
+   "empty_response",
+   "proxy_user",
+   "proxy_pass",
+   "spoofTxt",
+   "checkinA",
+   "idleA",
+   "c2_uri",
+   "request_headers"
+  ],
+  "not_serialised": [
+   "stomp",
+   "entrypoint",
+   "rop_dll",
+   "stack_chain",
+   "dnshost-lntdll",
+   "smb_pipe",
+   "key_strategy_value"
+  ],
+  "measured": {
+   "host_30": "+21",
+   "header_value_len_1_2": "equal",
+   "header_key_len_1_2": "equal",
+   "port_change": "0",
+   "type_TCP": "args collapse to 48"
+  }
+ },
+ "accuracy": {
+  "deterministic_probes": "all exact except header-length variants",
+  "random_profiles": "10/14 length-exact, remainder +-2..35 bytes"
+ },
+ "header_slots": {
+  "key": "4*floor((len+2)/3)",
+  "value": "4*floor((len+1)/3)",
+  "count": "none; 2 bytes when the profile supplies an empty map"
+ },
+ "host": "single write, verbatim",
+ "parity": {
+  "random_profiles": "17/23 exact",
+  "deterministic": "all exact except mixed short-header cases"
+ }
+}

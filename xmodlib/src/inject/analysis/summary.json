@@ -1,0 +1,1110 @@
+{
+ "modules": [
+  {
+   "index": 0,
+   "record": "inject_http",
+   "arch": "x86",
+   "module_file": "modules/00_inject_http_x86.bin",
+   "module_size": 214016,
+   "module_sha256": "cf113c3c505df6ed2ff9a08975c6fdb8a065f4efbe6a1dd61cdd57299afe7caa",
+   "pe_offset": 18508,
+   "image_base": "0x10000000",
+   "entry_rva": "0x484c",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 189548,
+     "raw_size": 189952
+    },
+    {
+     "name": ".data",
+     "vsize": 10112,
+     "raw_size": 10240
+    },
+    {
+     "name": ".rdata",
+     "vsize": 3832,
+     "raw_size": 4096
+    },
+    {
+     "name": ".bss",
+     "vsize": 49432,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 54,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 7408,
+     "raw_size": 7680
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 475,
+   "decompiled_functions": 440,
+   "fallback_disassembly_functions": 35,
+   "decompiled_c_file": "decomp/00_inject_http_x86.c",
+   "decompiled_c_size": 614224,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 1,
+   "record": "inject_http",
+   "arch": "x64",
+   "module_file": "modules/01_inject_http_x64.bin",
+   "module_size": 240128,
+   "module_sha256": "4a101ea3019512dd44b57951536efef0b563f4b2c487ce750f3543a4573583ba",
+   "pe_offset": 26544,
+   "image_base": "0x10000000",
+   "entry_rva": "0x67b0",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 200448,
+     "raw_size": 200704
+    },
+    {
+     "name": ".data",
+     "vsize": 16320,
+     "raw_size": 16384
+    },
+    {
+     "name": ".rdata",
+     "vsize": 6064,
+     "raw_size": 6144
+    },
+    {
+     "name": ".pdata",
+     "vsize": 5772,
+     "raw_size": 6144
+    },
+    {
+     "name": ".xdata",
+     "vsize": 7144,
+     "raw_size": 7168
+    },
+    {
+     "name": ".bss",
+     "vsize": 84584,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 54,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 1432,
+     "raw_size": 1536
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 484,
+   "decompiled_functions": 479,
+   "fallback_disassembly_functions": 5,
+   "decompiled_c_file": "decomp/01_inject_http_x64.c",
+   "decompiled_c_size": 720200,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 2,
+   "record": "inject_http_min",
+   "arch": "x86",
+   "module_file": "modules/02_inject_http_min_x86.bin",
+   "module_size": 83968,
+   "module_sha256": "08d175a026a145fd5b26420eb898b36dcdf87b720953a2fb7d9cd2d8053c0781",
+   "pe_offset": 8740,
+   "image_base": "0x10000000",
+   "entry_rva": "0x2224",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 71380,
+     "raw_size": 71680
+    },
+    {
+     "name": ".data",
+     "vsize": 4784,
+     "raw_size": 5120
+    },
+    {
+     "name": ".rdata",
+     "vsize": 1476,
+     "raw_size": 1536
+    },
+    {
+     "name": ".bss",
+     "vsize": 49064,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 58,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 3564,
+     "raw_size": 3584
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 241,
+   "decompiled_functions": 223,
+   "fallback_disassembly_functions": 18,
+   "decompiled_c_file": "decomp/02_inject_http_min_x86.c",
+   "decompiled_c_size": 243826,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 3,
+   "record": "inject_http_min",
+   "arch": "x64",
+   "module_file": "modules/03_inject_http_min_x64.bin",
+   "module_size": 96768,
+   "module_sha256": "5f9421e0246c1b7c225c52ccb1453a0f401f70644c70dfd0ad5174455e22f8d4",
+   "pe_offset": 8512,
+   "image_base": "0x10000000",
+   "entry_rva": "0x2140",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 75424,
+     "raw_size": 75776
+    },
+    {
+     "name": ".data",
+     "vsize": 9072,
+     "raw_size": 9216
+    },
+    {
+     "name": ".rdata",
+     "vsize": 1472,
+     "raw_size": 1536
+    },
+    {
+     "name": ".pdata",
+     "vsize": 2928,
+     "raw_size": 3072
+    },
+    {
+     "name": ".xdata",
+     "vsize": 3096,
+     "raw_size": 3584
+    },
+    {
+     "name": ".bss",
+     "vsize": 83928,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 58,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 1072,
+     "raw_size": 1536
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 247,
+   "decompiled_functions": 246,
+   "fallback_disassembly_functions": 1,
+   "decompiled_c_file": "decomp/03_inject_http_min_x64.c",
+   "decompiled_c_size": 280419,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 4,
+   "record": "inject_http_net",
+   "arch": "x86",
+   "module_file": "modules/04_inject_http_net_x86.bin",
+   "module_size": 75264,
+   "module_sha256": "33cc781b20c0680e75f9ce93c2853e80c40a8d7b2ead85888cc12348a35d38e9",
+   "pe_offset": 10612,
+   "image_base": "0x10000000",
+   "entry_rva": "0x2974",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 63976,
+     "raw_size": 64000
+    },
+    {
+     "name": ".data",
+     "vsize": 4128,
+     "raw_size": 4608
+    },
+    {
+     "name": ".rdata",
+     "vsize": 1200,
+     "raw_size": 1536
+    },
+    {
+     "name": ".bss",
+     "vsize": 48896,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 58,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 3016,
+     "raw_size": 3072
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 215,
+   "decompiled_functions": 198,
+   "fallback_disassembly_functions": 17,
+   "decompiled_c_file": "decomp/04_inject_http_net_x86.c",
+   "decompiled_c_size": 226354,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 5,
+   "record": "inject_http_net",
+   "arch": "x64",
+   "module_file": "modules/05_inject_http_net_x64.bin",
+   "module_size": 88576,
+   "module_sha256": "93e144b61be4a7e30ce17d61549f576bd99683934ec2b863d3cc43e44c6d9aa0",
+   "pe_offset": 10272,
+   "image_base": "0x10000000",
+   "entry_rva": "0x2820",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 69472,
+     "raw_size": 69632
+    },
+    {
+     "name": ".data",
+     "vsize": 7840,
+     "raw_size": 8192
+    },
+    {
+     "name": ".rdata",
+     "vsize": 1248,
+     "raw_size": 1536
+    },
+    {
+     "name": ".pdata",
+     "vsize": 2676,
+     "raw_size": 3072
+    },
+    {
+     "name": ".xdata",
+     "vsize": 2760,
+     "raw_size": 3072
+    },
+    {
+     "name": ".bss",
+     "vsize": 83560,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 58,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 960,
+     "raw_size": 1024
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 226,
+   "decompiled_functions": 225,
+   "fallback_disassembly_functions": 1,
+   "decompiled_c_file": "decomp/05_inject_http_net_x64.c",
+   "decompiled_c_size": 256369,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 6,
+   "record": "inject_tcp",
+   "arch": "x86",
+   "module_file": "modules/06_inject_tcp_x86.bin",
+   "module_size": 205312,
+   "module_sha256": "4d0ddb15506340bf92d8c67238b989c6ebb6f85952a3106c60a14fc01b881118",
+   "pe_offset": 18040,
+   "image_base": "0x10000000",
+   "entry_rva": "0x4678",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 180964,
+     "raw_size": 181248
+    },
+    {
+     "name": ".data",
+     "vsize": 10112,
+     "raw_size": 10240
+    },
+    {
+     "name": ".rdata",
+     "vsize": 3784,
+     "raw_size": 4096
+    },
+    {
+     "name": ".bss",
+     "vsize": 49432,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 53,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 7256,
+     "raw_size": 7680
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 465,
+   "decompiled_functions": 430,
+   "fallback_disassembly_functions": 35,
+   "decompiled_c_file": "decomp/06_inject_tcp_x86.c",
+   "decompiled_c_size": 584722,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 7,
+   "record": "inject_tcp",
+   "arch": "x64",
+   "module_file": "modules/07_inject_tcp_x64.bin",
+   "module_size": 231424,
+   "module_sha256": "39cfe46e04232997dae637e14cec84fcfe8c078ddcefb049add361029ef519bf",
+   "pe_offset": 26000,
+   "image_base": "0x10000000",
+   "entry_rva": "0x6590",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 191824,
+     "raw_size": 192000
+    },
+    {
+     "name": ".data",
+     "vsize": 16320,
+     "raw_size": 16384
+    },
+    {
+     "name": ".rdata",
+     "vsize": 5968,
+     "raw_size": 6144
+    },
+    {
+     "name": ".pdata",
+     "vsize": 5700,
+     "raw_size": 6144
+    },
+    {
+     "name": ".xdata",
+     "vsize": 7016,
+     "raw_size": 7168
+    },
+    {
+     "name": ".bss",
+     "vsize": 84584,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 53,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 1432,
+     "raw_size": 1536
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 478,
+   "decompiled_functions": 473,
+   "fallback_disassembly_functions": 5,
+   "decompiled_c_file": "decomp/07_inject_tcp_x64.c",
+   "decompiled_c_size": 693453,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 8,
+   "record": "inject_tcp_min",
+   "arch": "x86",
+   "module_file": "modules/08_inject_tcp_min_x86.bin",
+   "module_size": 75264,
+   "module_sha256": "5d43595008cede1ac256778aa6460a5da5a66407779c20e87eaff3366128e9ef",
+   "pe_offset": 8444,
+   "image_base": "0x10000000",
+   "entry_rva": "0x20fc",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 62496,
+     "raw_size": 62976
+    },
+    {
+     "name": ".data",
+     "vsize": 4624,
+     "raw_size": 5120
+    },
+    {
+     "name": ".rdata",
+     "vsize": 1432,
+     "raw_size": 1536
+    },
+    {
+     "name": ".bss",
+     "vsize": 49064,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 57,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 3320,
+     "raw_size": 3584
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 229,
+   "decompiled_functions": 211,
+   "fallback_disassembly_functions": 18,
+   "decompiled_c_file": "decomp/08_inject_tcp_min_x86.c",
+   "decompiled_c_size": 214039,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 9,
+   "record": "inject_tcp_min",
+   "arch": "x64",
+   "module_file": "modules/09_inject_tcp_min_x64.bin",
+   "module_size": 87552,
+   "module_sha256": "7327770ddbbabd28ff5f10283ca3a7f48dcfe6537876d32b00dbf92119bb19f6",
+   "pe_offset": 8144,
+   "image_base": "0x10000000",
+   "entry_rva": "0x1fd0",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 66976,
+     "raw_size": 67072
+    },
+    {
+     "name": ".data",
+     "vsize": 9072,
+     "raw_size": 9216
+    },
+    {
+     "name": ".rdata",
+     "vsize": 1392,
+     "raw_size": 1536
+    },
+    {
+     "name": ".pdata",
+     "vsize": 2856,
+     "raw_size": 3072
+    },
+    {
+     "name": ".xdata",
+     "vsize": 2968,
+     "raw_size": 3072
+    },
+    {
+     "name": ".bss",
+     "vsize": 83928,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 57,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 1060,
+     "raw_size": 1536
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 241,
+   "decompiled_functions": 236,
+   "fallback_disassembly_functions": 5,
+   "decompiled_c_file": "decomp/09_inject_tcp_min_x64.c",
+   "decompiled_c_size": 258818,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 10,
+   "record": "inject_tcp_net",
+   "arch": "x86",
+   "module_file": "modules/10_inject_tcp_net_x86.bin",
+   "module_size": 54784,
+   "module_sha256": "65c71b1bb4b7ffb0e16fe0706d8f34739d4d661dab507d3206944e8f09daa806",
+   "pe_offset": 10124,
+   "image_base": "0x10000000",
+   "entry_rva": "0x278c",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 45384,
+     "raw_size": 45568
+    },
+    {
+     "name": ".data",
+     "vsize": 3584,
+     "raw_size": 3584
+    },
+    {
+     "name": ".rdata",
+     "vsize": 1000,
+     "raw_size": 1024
+    },
+    {
+     "name": ".bss",
+     "vsize": 48896,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 57,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 2364,
+     "raw_size": 2560
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 169,
+   "decompiled_functions": 155,
+   "fallback_disassembly_functions": 14,
+   "decompiled_c_file": "decomp/10_inject_tcp_net_x86.c",
+   "decompiled_c_size": 160946,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 11,
+   "record": "inject_tcp_net",
+   "arch": "x64",
+   "module_file": "modules/11_inject_tcp_net_x64.bin",
+   "module_size": 79872,
+   "module_sha256": "8cd477648d4d2c52945b7fc5b7f8bfc4c27f4197221437e042d67d674e6ab99c",
+   "pe_offset": 9728,
+   "image_base": "0x10000000",
+   "entry_rva": "0x2600",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 60848,
+     "raw_size": 60928
+    },
+    {
+     "name": ".data",
+     "vsize": 7840,
+     "raw_size": 8192
+    },
+    {
+     "name": ".rdata",
+     "vsize": 1168,
+     "raw_size": 1536
+    },
+    {
+     "name": ".pdata",
+     "vsize": 2604,
+     "raw_size": 3072
+    },
+    {
+     "name": ".xdata",
+     "vsize": 2632,
+     "raw_size": 3072
+    },
+    {
+     "name": ".bss",
+     "vsize": 83560,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 57,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 956,
+     "raw_size": 1024
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 220,
+   "decompiled_functions": 220,
+   "fallback_disassembly_functions": 0,
+   "decompiled_c_file": "decomp/11_inject_tcp_net_x64.c",
+   "decompiled_c_size": 231346,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 12,
+   "record": "inject_smb",
+   "arch": "x86",
+   "module_file": "modules/12_inject_smb_x86.bin",
+   "module_size": 205824,
+   "module_sha256": "c87e9892d26dc4445b486b8fb3ff75d9be7e3ce53ad38aff8e9b091b8e5ea0b4",
+   "pe_offset": 18024,
+   "image_base": "0x10000000",
+   "entry_rva": "0x4668",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 181404,
+     "raw_size": 181760
+    },
+    {
+     "name": ".data",
+     "vsize": 10112,
+     "raw_size": 10240
+    },
+    {
+     "name": ".rdata",
+     "vsize": 3780,
+     "raw_size": 4096
+    },
+    {
+     "name": ".bss",
+     "vsize": 49432,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 53,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 7256,
+     "raw_size": 7680
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 466,
+   "decompiled_functions": 431,
+   "fallback_disassembly_functions": 35,
+   "decompiled_c_file": "decomp/12_inject_smb_x86.c",
+   "decompiled_c_size": 586247,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 13,
+   "record": "inject_smb",
+   "arch": "x64",
+   "module_file": "modules/13_inject_smb_x64.bin",
+   "module_size": 231936,
+   "module_sha256": "d3e648fea4669c69041e4278adf748952107a0bcd8bb34734453eae03c46beae",
+   "pe_offset": 25984,
+   "image_base": "0x10000000",
+   "entry_rva": "0x6580",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 192224,
+     "raw_size": 192512
+    },
+    {
+     "name": ".data",
+     "vsize": 16320,
+     "raw_size": 16384
+    },
+    {
+     "name": ".rdata",
+     "vsize": 5968,
+     "raw_size": 6144
+    },
+    {
+     "name": ".pdata",
+     "vsize": 5712,
+     "raw_size": 6144
+    },
+    {
+     "name": ".xdata",
+     "vsize": 7036,
+     "raw_size": 7168
+    },
+    {
+     "name": ".bss",
+     "vsize": 84584,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 53,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 1432,
+     "raw_size": 1536
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 479,
+   "decompiled_functions": 470,
+   "fallback_disassembly_functions": 9,
+   "decompiled_c_file": "decomp/13_inject_smb_x64.c",
+   "decompiled_c_size": 710803,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 14,
+   "record": "inject_smb_min",
+   "arch": "x86",
+   "module_file": "modules/14_inject_smb_min_x86.bin",
+   "module_size": 75264,
+   "module_sha256": "7b67fc6ff61f73183ba5795d19299b708901db692ee9709bc2e28b3f947d0c4c",
+   "pe_offset": 8444,
+   "image_base": "0x10000000",
+   "entry_rva": "0x20fc",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 62952,
+     "raw_size": 62976
+    },
+    {
+     "name": ".data",
+     "vsize": 4624,
+     "raw_size": 5120
+    },
+    {
+     "name": ".rdata",
+     "vsize": 1428,
+     "raw_size": 1536
+    },
+    {
+     "name": ".bss",
+     "vsize": 49064,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 57,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 3316,
+     "raw_size": 3584
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 230,
+   "decompiled_functions": 212,
+   "fallback_disassembly_functions": 18,
+   "decompiled_c_file": "decomp/14_inject_smb_min_x86.c",
+   "decompiled_c_size": 215087,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 15,
+   "record": "inject_smb_min",
+   "arch": "x64",
+   "module_file": "modules/15_inject_smb_min_x64.bin",
+   "module_size": 88064,
+   "module_sha256": "48b6b3abe361af58edccc42c586e1237081dff59f86960c55b730ce269a61d3b",
+   "pe_offset": 8144,
+   "image_base": "0x10000000",
+   "entry_rva": "0x1fd0",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 67392,
+     "raw_size": 67584
+    },
+    {
+     "name": ".data",
+     "vsize": 9072,
+     "raw_size": 9216
+    },
+    {
+     "name": ".rdata",
+     "vsize": 1392,
+     "raw_size": 1536
+    },
+    {
+     "name": ".pdata",
+     "vsize": 2868,
+     "raw_size": 3072
+    },
+    {
+     "name": ".xdata",
+     "vsize": 2988,
+     "raw_size": 3072
+    },
+    {
+     "name": ".bss",
+     "vsize": 83928,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 57,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 1060,
+     "raw_size": 1536
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 242,
+   "decompiled_functions": 237,
+   "fallback_disassembly_functions": 5,
+   "decompiled_c_file": "decomp/15_inject_smb_min_x64.c",
+   "decompiled_c_size": 259425,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 16,
+   "record": "inject_smb_net",
+   "arch": "x86",
+   "module_file": "modules/16_inject_smb_net_x86.bin",
+   "module_size": 55296,
+   "module_sha256": "507b04041429d5f059960022efa5a38b3483d3d665cab548e0b32d60a60c8204",
+   "pe_offset": 10108,
+   "image_base": "0x10000000",
+   "entry_rva": "0x277c",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 45864,
+     "raw_size": 46080
+    },
+    {
+     "name": ".data",
+     "vsize": 3584,
+     "raw_size": 3584
+    },
+    {
+     "name": ".rdata",
+     "vsize": 996,
+     "raw_size": 1024
+    },
+    {
+     "name": ".bss",
+     "vsize": 48896,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 57,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 2356,
+     "raw_size": 2560
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 170,
+   "decompiled_functions": 156,
+   "fallback_disassembly_functions": 14,
+   "decompiled_c_file": "decomp/16_inject_smb_net_x86.c",
+   "decompiled_c_size": 162552,
+   "strings_split_chunks": false
+  },
+  {
+   "index": 17,
+   "record": "inject_smb_net",
+   "arch": "x64",
+   "module_file": "modules/17_inject_smb_net_x64.bin",
+   "module_size": 80384,
+   "module_sha256": "8a6d321281d6bec8b510dbde54d579a96764de871d5c16c12361190caf1938a5",
+   "pe_offset": 9712,
+   "image_base": "0x10000000",
+   "entry_rva": "0x25f0",
+   "sections": [
+    {
+     "name": ".text",
+     "vsize": 61248,
+     "raw_size": 61440
+    },
+    {
+     "name": ".data",
+     "vsize": 7840,
+     "raw_size": 8192
+    },
+    {
+     "name": ".rdata",
+     "vsize": 1168,
+     "raw_size": 1536
+    },
+    {
+     "name": ".pdata",
+     "vsize": 2616,
+     "raw_size": 3072
+    },
+    {
+     "name": ".xdata",
+     "vsize": 2652,
+     "raw_size": 3072
+    },
+    {
+     "name": ".bss",
+     "vsize": 83560,
+     "raw_size": 0
+    },
+    {
+     "name": ".edata",
+     "vsize": 57,
+     "raw_size": 512
+    },
+    {
+     "name": ".idata",
+     "vsize": 20,
+     "raw_size": 512
+    },
+    {
+     "name": ".reloc",
+     "vsize": 956,
+     "raw_size": 1024
+    }
+   ],
+   "imports": 0,
+   "exports": 0,
+   "total_functions": 221,
+   "decompiled_functions": 217,
+   "fallback_disassembly_functions": 4,
+   "decompiled_c_file": "decomp/17_inject_smb_net_x64.c",
+   "decompiled_c_size": 238605,
+   "strings_split_chunks": false
+  }
+ ],
+ "totals": {
+  "modules": 18,
+  "total_functions": 5498,
+  "decompiled_functions": 5259,
+  "fallback_disassembly_functions": 239,
+  "decompiled_pct": 95.65,
+  "coverage_pct": 100.0
+ }
+}

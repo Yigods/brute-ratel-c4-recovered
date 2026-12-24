@@ -1,0 +1,26 @@
+{
+ "records": [
+  {
+   "arch": "x86",
+   "module": "xmodlib/modules/22_mimikatz_x86.bin",
+   "module_size": 1039872,
+   "module_sha256": "86639593544e596264d6fae16b03e2a26b59b0229f8a7fb6d20038250e91810b",
+   "embedded_pe": "src/mimikatz/embedded/mimikatz_x86.dll",
+   "embedded_sha256": "e9368184407c72751fd9859318881737b420109c22981f00bdd36e1cc8a823b7",
+   "pe_offset": 304,
+   "reverse_matches_module": true,
+   "matches_restored_pe_file": true
+  },
+  {
+   "arch": "x64",
+   "module": "xmodlib/modules/23_mimikatz_x64.bin",
+   "module_size": 1250816,
+   "module_sha256": "267f7595c94247ad15436acc9efbb84af5390dbd795c103dcc306183c85f5476",
+   "embedded_pe": "src/mimikatz/embedded/mimikatz_x64.dll",
+   "embedded_sha256": "0469fc6c186a497f7d20dae0e1400063197095c9b81bd7177a526aa2edb9d1ea",
+   "pe_offset": 312,
+   "reverse_matches_module": true,
+   "matches_restored_pe_file": true
+  }
+ ]
+}

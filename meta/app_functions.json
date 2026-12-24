@@ -1,0 +1,3376 @@
+[
+ {
+  "name": "main.br_root",
+  "start": 7297408,
+  "end": 7308704,
+  "file": "./brute_auth_api.go",
+  "line": 14
+ },
+ {
+  "name": "main.br_root.func18",
+  "start": 7308704,
+  "end": 7308800,
+  "file": "./brute_auth_api.go",
+  "line": 257
+ },
+ {
+  "name": "main.br_root.func17",
+  "start": 7308800,
+  "end": 7308896,
+  "file": "./brute_auth_api.go",
+  "line": 243
+ },
+ {
+  "name": "main.br_root.func16",
+  "start": 7308896,
+  "end": 7308992,
+  "file": "./brute_auth_api.go",
+  "line": 241
+ },
+ {
+  "name": "main.br_root.func15",
+  "start": 7308992,
+  "end": 7309088,
+  "file": "./brute_auth_api.go",
+  "line": 231
+ },
+ {
+  "name": "main.br_root.func14",
+  "start": 7309088,
+  "end": 7309184,
+  "file": "./brute_auth_api.go",
+  "line": 225
+ },
+ {
+  "name": "main.br_root.func13",
+  "start": 7309184,
+  "end": 7309280,
+  "file": "./brute_auth_api.go",
+  "line": 201
+ },
+ {
+  "name": "main.br_root.func12",
+  "start": 7309280,
+  "end": 7309376,
+  "file": "./brute_auth_api.go",
+  "line": 195
+ },
+ {
+  "name": "main.br_root.func11",
+  "start": 7309376,
+  "end": 7309472,
+  "file": "./brute_auth_api.go",
+  "line": 189
+ },
+ {
+  "name": "main.br_root.func10",
+  "start": 7309472,
+  "end": 7309568,
+  "file": "./brute_auth_api.go",
+  "line": 182
+ },
+ {
+  "name": "main.br_root.func9",
+  "start": 7309568,
+  "end": 7309664,
+  "file": "./brute_auth_api.go",
+  "line": 154
+ },
+ {
+  "name": "main.br_root.func8",
+  "start": 7309664,
+  "end": 7309760,
+  "file": "./brute_auth_api.go",
+  "line": 152
+ },
+ {
+  "name": "main.br_root.func7",
+  "start": 7309760,
+  "end": 7309856,
+  "file": "./brute_auth_api.go",
+  "line": 134
+ },
+ {
+  "name": "main.br_root.func6",
+  "start": 7309856,
+  "end": 7309952,
+  "file": "./brute_auth_api.go",
+  "line": 130
+ },
+ {
+  "name": "main.br_root.func5",
+  "start": 7309952,
+  "end": 7310048,
+  "file": "./brute_auth_api.go",
+  "line": 127
+ },
+ {
+  "name": "main.br_root.func4",
+  "start": 7310048,
+  "end": 7310144,
+  "file": "./brute_auth_api.go",
+  "line": 66
+ },
+ {
+  "name": "main.br_root.func3",
+  "start": 7310144,
+  "end": 7310240,
+  "file": "./brute_auth_api.go",
+  "line": 55
+ },
+ {
+  "name": "main.br_root.func2",
+  "start": 7310240,
+  "end": 7310336,
+  "file": "./brute_auth_api.go",
+  "line": 54
+ },
+ {
+  "name": "main.br_root.func1",
+  "start": 7310336,
+  "end": 7310432,
+  "file": "./brute_auth_api.go",
+  "line": 20
+ },
+ {
+  "name": "main.br_logout",
+  "start": 7310432,
+  "end": 7311296,
+  "file": "./brute_auth_api.go",
+  "line": 262
+ },
+ {
+  "name": "main.br_logout.func1",
+  "start": 7311296,
+  "end": 7311392,
+  "file": "./brute_auth_api.go",
+  "line": 277
+ },
+ {
+  "name": "main.br_createuser",
+  "start": 7311392,
+  "end": 7313248,
+  "file": "./brute_auth_api.go",
+  "line": 282
+ },
+ {
+  "name": "main.br_createuser.func3",
+  "start": 7313248,
+  "end": 7313344,
+  "file": "./brute_auth_api.go",
+  "line": 322
+ },
+ {
+  "name": "main.br_createuser.func2",
+  "start": 7313344,
+  "end": 7313440,
+  "file": "./brute_auth_api.go",
+  "line": 311
+ },
+ {
+  "name": "main.br_createuser.func1",
+  "start": 7313440,
+  "end": 7313536,
+  "file": "./brute_auth_api.go",
+  "line": 297
+ },
+ {
+  "name": "main.br_deleteuser",
+  "start": 7313536,
+  "end": 7314752,
+  "file": "./brute_auth_api.go",
+  "line": 328
+ },
+ {
+  "name": "main.br_deleteuser.func1",
+  "start": 7314752,
+  "end": 7314848,
+  "file": "./brute_auth_api.go",
+  "line": 350
+ },
+ {
+  "name": "main.br_resetuser",
+  "start": 7314848,
+  "end": 7316480,
+  "file": "./brute_auth_api.go",
+  "line": 363
+ },
+ {
+  "name": "main.br_resetuser.func1",
+  "start": 7316480,
+  "end": 7316576,
+  "file": "./brute_auth_api.go",
+  "line": 392
+ },
+ {
+  "name": "main.br_listusers",
+  "start": 7316576,
+  "end": 7317696,
+  "file": "./brute_auth_api.go",
+  "line": 409
+ },
+ {
+  "name": "main.check_user_session",
+  "start": 7317696,
+  "end": 7319168,
+  "file": "./brute_auth_api.go",
+  "line": 440
+ },
+ {
+  "name": "main.check_user_session.func3",
+  "start": 7319168,
+  "end": 7319264,
+  "file": "./brute_auth_api.go",
+  "line": 465
+ },
+ {
+  "name": "main.check_user_session.func2",
+  "start": 7319264,
+  "end": 7319360,
+  "file": "./brute_auth_api.go",
+  "line": 463
+ },
+ {
+  "name": "main.check_user_session.func1",
+  "start": 7319360,
+  "end": 7319456,
+  "file": "./brute_auth_api.go",
+  "line": 449
+ },
+ {
+  "name": "main.br_list_bgr",
+  "start": 7319456,
+  "end": 7320160,
+  "file": "./brute_badger_api.go",
+  "line": 85
+ },
+ {
+  "name": "main.rc4EncryptEncodeToString",
+  "start": 7320160,
+  "end": 7320448,
+  "file": "./brute_badger_api.go",
+  "line": 99
+ },
+ {
+  "name": "main.rc4EncryptDllToBytes",
+  "start": 7320448,
+  "end": 7320672,
+  "file": "./brute_badger_api.go",
+  "line": 109
+ },
+ {
+  "name": "main.pack_config_buffer",
+  "start": 7320672,
+  "end": 7321184,
+  "file": "./brute_badger_api.go",
+  "line": 116
+ },
+ {
+  "name": "main.pack_config_int",
+  "start": 7321184,
+  "end": 7321536,
+  "file": "./brute_badger_api.go",
+  "line": 132
+ },
+ {
+  "name": "main.build_http_config",
+  "start": 7321536,
+  "end": 7322720,
+  "file": "./brute_badger_api.go",
+  "line": 143
+ },
+ {
+  "name": "main.build_tcp_config",
+  "start": 7322720,
+  "end": 7323136,
+  "file": "./brute_badger_api.go",
+  "line": 184
+ },
+ {
+  "name": "main.build_smb_config",
+  "start": 7323136,
+  "end": 7323552,
+  "file": "./brute_badger_api.go",
+  "line": 201
+ },
+ {
+  "name": "main.payload_arg_builder",
+  "start": 7323552,
+  "end": 7340704,
+  "file": "./brute_badger_api.go",
+  "line": 217
+ },
+ {
+  "name": "main.payload_arg_builder.func2",
+  "start": 7340704,
+  "end": 7340800,
+  "file": "./brute_badger_api.go",
+  "line": 454
+ },
+ {
+  "name": "main.payload_arg_builder.func1",
+  "start": 7340800,
+  "end": 7340896,
+  "file": "./brute_badger_api.go",
+  "line": 432
+ },
+ {
+  "name": "main.return_appended_args",
+  "start": 7340896,
+  "end": 7341216,
+  "file": "./brute_badger_api.go",
+  "line": 692
+ },
+ {
+  "name": "main.AddUserActivity",
+  "start": 7341216,
+  "end": 7345472,
+  "file": "./brute_badger_api.go",
+  "line": 700
+ },
+ {
+  "name": "main.parse_bgr_cmd",
+  "start": 7345472,
+  "end": 7390144,
+  "file": "./brute_badger_api.go",
+  "line": 775
+ },
+ {
+  "name": "main.parse_bgr_cmd.func12",
+  "start": 7390144,
+  "end": 7390272,
+  "file": "./brute_badger_api.go",
+  "line": 1472
+ },
+ {
+  "name": "main.parse_bgr_cmd.func11",
+  "start": 7390272,
+  "end": 7390368,
+  "file": "./brute_badger_api.go",
+  "line": 1456
+ },
+ {
+  "name": "main.parse_bgr_cmd.func10",
+  "start": 7390368,
+  "end": 7390464,
+  "file": "./brute_badger_api.go",
+  "line": 1287
+ },
+ {
+  "name": "main.parse_bgr_cmd.func9",
+  "start": 7390464,
+  "end": 7390560,
+  "file": "./brute_badger_api.go",
+  "line": 1283
+ },
+ {
+  "name": "main.parse_bgr_cmd.func8",
+  "start": 7390560,
+  "end": 7390656,
+  "file": "./brute_badger_api.go",
+  "line": 1273
+ },
+ {
+  "name": "main.parse_bgr_cmd.func7",
+  "start": 7390656,
+  "end": 7390752,
+  "file": "./brute_badger_api.go",
+  "line": 1269
+ },
+ {
+  "name": "main.parse_bgr_cmd.func5",
+  "start": 7390752,
+  "end": 7390848,
+  "file": "./brute_badger_api.go",
+  "line": 1257
+ },
+ {
+  "name": "main.parse_bgr_cmd.func2",
+  "start": 7390848,
+  "end": 7390944,
+  "file": "./brute_badger_api.go",
+  "line": 1238
+ },
+ {
+  "name": "main.br_set_bgr_upload",
+  "start": 7390944,
+  "end": 7396704,
+  "file": "./brute_badger_api.go",
+  "line": 1884
+ },
+ {
+  "name": "main.br_set_bgr_upload.func8",
+  "start": 7396704,
+  "end": 7396800,
+  "file": "./brute_badger_api.go",
+  "line": 1978
+ },
+ {
+  "name": "main.br_set_bgr_upload.func7",
+  "start": 7396800,
+  "end": 7396896,
+  "file": "./brute_badger_api.go",
+  "line": 1968
+ },
+ {
+  "name": "main.br_set_bgr_upload.func6",
+  "start": 7396896,
+  "end": 7396992,
+  "file": "./brute_badger_api.go",
+  "line": 1943
+ },
+ {
+  "name": "main.br_set_bgr_upload.func5",
+  "start": 7396992,
+  "end": 7397088,
+  "file": "./brute_badger_api.go",
+  "line": 1934
+ },
+ {
+  "name": "main.br_set_bgr_upload.func4",
+  "start": 7397088,
+  "end": 7397184,
+  "file": "./brute_badger_api.go",
+  "line": 1929
+ },
+ {
+  "name": "main.br_set_bgr_upload.func3",
+  "start": 7397184,
+  "end": 7397280,
+  "file": "./brute_badger_api.go",
+  "line": 1927
+ },
+ {
+  "name": "main.br_set_bgr_upload.func2",
+  "start": 7397280,
+  "end": 7397376,
+  "file": "./brute_badger_api.go",
+  "line": 1923
+ },
+ {
+  "name": "main.br_set_bgr_upload.func1",
+  "start": 7397376,
+  "end": 7397472,
+  "file": "./brute_badger_api.go",
+  "line": 1916
+ },
+ {
+  "name": "main.br_set_bgr_cmd",
+  "start": 7397472,
+  "end": 7406400,
+  "file": "./brute_badger_api.go",
+  "line": 1996
+ },
+ {
+  "name": "main.br_blk_cmd",
+  "start": 7406400,
+  "end": 7409472,
+  "file": "./brute_badger_api.go",
+  "line": 2124
+ },
+ {
+  "name": "main.br_blk_cmd.func1",
+  "start": 7409472,
+  "end": 7409568,
+  "file": "./brute_badger_api.go",
+  "line": 2190
+ },
+ {
+  "name": "main.br_listener_passwd",
+  "start": 7409568,
+  "end": 7412288,
+  "file": "./brute_badger_api.go",
+  "line": 2204
+ },
+ {
+  "name": "main.br_listener_passwd.func1",
+  "start": 7412288,
+  "end": 7412384,
+  "file": "./brute_badger_api.go",
+  "line": 2249
+ },
+ {
+  "name": "main.br_list_bgr_cmdq",
+  "start": 7412384,
+  "end": 7414016,
+  "file": "./brute_badger_api.go",
+  "line": 2259
+ },
+ {
+  "name": "main.br_clear_bgr_cmdq",
+  "start": 7414016,
+  "end": 7414848,
+  "file": "./brute_badger_api.go",
+  "line": 2288
+ },
+ {
+  "name": "main.br_ws_handler",
+  "start": 7414848,
+  "end": 7418752,
+  "file": "./brute_badger_api.go",
+  "line": 2313
+ },
+ {
+  "name": "main.br_ws_handler.func9",
+  "start": 7418752,
+  "end": 7418848,
+  "file": "./brute_badger_api.go",
+  "line": 2397
+ },
+ {
+  "name": "main.br_ws_handler.func8",
+  "start": 7418848,
+  "end": 7418944,
+  "file": "./brute_badger_api.go",
+  "line": 2391
+ },
+ {
+  "name": "main.br_ws_handler.func7",
+  "start": 7418944,
+  "end": 7419040,
+  "file": "./brute_badger_api.go",
+  "line": 2376
+ },
+ {
+  "name": "main.br_ws_handler.func6",
+  "start": 7419040,
+  "end": 7419136,
+  "file": "./brute_badger_api.go",
+  "line": 2371
+ },
+ {
+  "name": "main.br_ws_handler.func5",
+  "start": 7419136,
+  "end": 7419232,
+  "file": "./brute_badger_api.go",
+  "line": 2364
+ },
+ {
+  "name": "main.br_ws_handler.func4",
+  "start": 7419232,
+  "end": 7419328,
+  "file": "./brute_badger_api.go",
+  "line": 2358
+ },
+ {
+  "name": "main.br_ws_handler.func3",
+  "start": 7419328,
+  "end": 7419424,
+  "file": "./brute_badger_api.go",
+  "line": 2330
+ },
+ {
+  "name": "main.br_ws_handler.func2",
+  "start": 7419424,
+  "end": 7419520,
+  "file": "./brute_badger_api.go",
+  "line": 2325
+ },
+ {
+  "name": "main.br_ws_handler.func1",
+  "start": 7419520,
+  "end": 7419616,
+  "file": "./brute_badger_api.go",
+  "line": 2323
+ },
+ {
+  "name": "main.br_switch_profile",
+  "start": 7419616,
+  "end": 7421024,
+  "file": "./brute_badger_api.go",
+  "line": 2406
+ },
+ {
+  "name": "main.br_switch_profile.func1",
+  "start": 7421024,
+  "end": 7421120,
+  "file": "./brute_badger_api.go",
+  "line": 2429
+ },
+ {
+  "name": "main.pack_staging_args",
+  "start": 7421120,
+  "end": 7423840,
+  "file": "./brute_badger_api.go",
+  "line": 2469
+ },
+ {
+  "name": "main.shc_config_builder",
+  "start": 7423840,
+  "end": 7426848,
+  "file": "./brute_badger_api.go",
+  "line": 2521
+ },
+ {
+  "name": "main.shc_config_builder.func1",
+  "start": 7426848,
+  "end": 7426944,
+  "file": "./brute_badger_api.go",
+  "line": 2573
+ },
+ {
+  "name": "main.GenNonce",
+  "start": 7426944,
+  "end": 7427680,
+  "file": "./brute_crypter.go",
+  "line": 187
+ },
+ {
+  "name": "main.GenRandomBytes",
+  "start": 7427680,
+  "end": 7428224,
+  "file": "./brute_crypter.go",
+  "line": 210
+ },
+ {
+  "name": "main.ifsc",
+  "start": 7428224,
+  "end": 7428576,
+  "file": "./brute_crypter.go",
+  "line": 219
+ },
+ {
+  "name": "main.KeyExpansionCore",
+  "start": 7428576,
+  "end": 7429024,
+  "file": "./brute_crypter.go",
+  "line": 263
+ },
+ {
+  "name": "main.KeyExpansion",
+  "start": 7429024,
+  "end": 7429440,
+  "file": "./brute_crypter.go",
+  "line": 281
+ },
+ {
+  "name": "main.ShiftRowsLeft",
+  "start": 7429440,
+  "end": 7429728,
+  "file": "./brute_crypter.go",
+  "line": 325
+ },
+ {
+  "name": "main.ShiftRowsRight",
+  "start": 7429728,
+  "end": 7430016,
+  "file": "./brute_crypter.go",
+  "line": 352
+ },
+ {
+  "name": "main.MixColumns",
+  "start": 7430016,
+  "end": 7432064,
+  "file": "./brute_crypter.go",
+  "line": 379
+ },
+ {
+  "name": "main.MixInverseColumns",
+  "start": 7432064,
+  "end": 7435232,
+  "file": "./brute_crypter.go",
+  "line": 406
+ },
+ {
+  "name": "main.encryptmsg",
+  "start": 7435232,
+  "end": 7436128,
+  "file": "./brute_crypter.go",
+  "line": 433
+ },
+ {
+  "name": "main.decryptmsg",
+  "start": 7436128,
+  "end": 7436992,
+  "file": "./brute_crypter.go",
+  "line": 459
+ },
+ {
+  "name": "main.EncryptVortexMsg",
+  "start": 7436992,
+  "end": 7437984,
+  "file": "./brute_crypter.go",
+  "line": 544
+ },
+ {
+  "name": "main.DecryptVortexMsg",
+  "start": 7437984,
+  "end": 7438880,
+  "file": "./brute_crypter.go",
+  "line": 598
+ },
+ {
+  "name": "main.returnError",
+  "start": 7438880,
+  "end": 7439520,
+  "file": "./brute_listener_api.go",
+  "line": 120
+ },
+ {
+  "name": "main.returnError.func1",
+  "start": 7439520,
+  "end": 7439616,
+  "file": "./brute_listener_api.go",
+  "line": 129
+ },
+ {
+  "name": "main.interface2slice",
+  "start": 7439616,
+  "end": 7440448,
+  "file": "./brute_listener_api.go",
+  "line": 133
+ },
+ {
+  "name": "main.verify_dns_listener_fields",
+  "start": 7440448,
+  "end": 7442304,
+  "file": "./brute_listener_api.go",
+  "line": 162
+ },
+ {
+  "name": "main.br_validate_useragent",
+  "start": 7442304,
+  "end": 7442880,
+  "file": "./brute_listener_api.go",
+  "line": 282
+ },
+ {
+  "name": "main.br_enabled_dns_debug",
+  "start": 7442880,
+  "end": 7443456,
+  "file": "./brute_listener_api.go",
+  "line": 301
+ },
+ {
+  "name": "main.br_creatednslistener",
+  "start": 7443456,
+  "end": 7458592,
+  "file": "./brute_listener_api.go",
+  "line": 323
+ },
+ {
+  "name": "main.br_creatednslistener.func2",
+  "start": 7458592,
+  "end": 7458688,
+  "file": "./brute_listener_api.go",
+  "line": 598
+ },
+ {
+  "name": "main.br_creatednslistener.func1",
+  "start": 7458688,
+  "end": 7458784,
+  "file": "./brute_listener_api.go",
+  "line": 597
+ },
+ {
+  "name": "main.verify_http_listener_fields",
+  "start": 7458784,
+  "end": 7460416,
+  "file": "./brute_listener_api.go",
+  "line": 605
+ },
+ {
+  "name": "main.br_restartlistener",
+  "start": 7460416,
+  "end": 7461408,
+  "file": "./brute_listener_api.go",
+  "line": 711
+ },
+ {
+  "name": "main.br_createhttplistener",
+  "start": 7461408,
+  "end": 7477536,
+  "file": "./brute_listener_api.go",
+  "line": 742
+ },
+ {
+  "name": "main.br_createhttplistener.func2",
+  "start": 7477536,
+  "end": 7477632,
+  "file": "./brute_listener_api.go",
+  "line": 1017
+ },
+ {
+  "name": "main.br_createhttplistener.func1",
+  "start": 7477632,
+  "end": 7477728,
+  "file": "./brute_listener_api.go",
+  "line": 1016
+ },
+ {
+  "name": "main.parsePivotLoop",
+  "start": 7477728,
+  "end": 7478464,
+  "file": "./brute_listener_api.go",
+  "line": 1037
+ },
+ {
+  "name": "main.parsePivotGraph",
+  "start": 7478464,
+  "end": 7480032,
+  "file": "./brute_listener_api.go",
+  "line": 1062
+ },
+ {
+  "name": "main.Utf8toUtf16",
+  "start": 7480032,
+  "end": 7480256,
+  "file": "./brute_listener_api.go",
+  "line": 1094
+ },
+ {
+  "name": "main.DecodeUTF16",
+  "start": 7480256,
+  "end": 7480832,
+  "file": "./brute_listener_api.go",
+  "line": 1104
+ },
+ {
+  "name": "main.get_file_md5",
+  "start": 7480832,
+  "end": 7481280,
+  "file": "./brute_listener_api.go",
+  "line": 1121
+ },
+ {
+  "name": "main.get_file_md5.func1",
+  "start": 7481280,
+  "end": 7481376,
+  "file": "./brute_listener_api.go",
+  "line": 1124
+ },
+ {
+  "name": "main.parse_badger_entry",
+  "start": 7481376,
+  "end": 7483360,
+  "file": "./brute_listener_api.go",
+  "line": 1135
+ },
+ {
+  "name": "main.verifyBadgerEntryAuth",
+  "start": 7483360,
+  "end": 7485088,
+  "file": "./brute_listener_api.go",
+  "line": 1183
+ },
+ {
+  "name": "main.verifyBadgerEntryAuth.func1",
+  "start": 7485088,
+  "end": 7485184,
+  "file": "./brute_listener_api.go",
+  "line": 1196
+ },
+ {
+  "name": "main.extract_badger_post_data",
+  "start": 7485184,
+  "end": 7486368,
+  "file": "./brute_listener_api.go",
+  "line": 1215
+ },
+ {
+  "name": "main.process_badger_authentication",
+  "start": 7486368,
+  "end": 7494464,
+  "file": "./brute_listener_api.go",
+  "line": 1251
+ },
+ {
+  "name": "main.process_badger_authentication.func4",
+  "start": 7494464,
+  "end": 7494592,
+  "file": "./brute_listener_api.go",
+  "line": 1401
+ },
+ {
+  "name": "main.process_badger_authentication.func3",
+  "start": 7494592,
+  "end": 7494688,
+  "file": "./brute_listener_api.go",
+  "line": 1381
+ },
+ {
+  "name": "main.process_badger_authentication.func2",
+  "start": 7494688,
+  "end": 7494784,
+  "file": "./brute_listener_api.go",
+  "line": 1351
+ },
+ {
+  "name": "main.process_badger_authentication.func1",
+  "start": 7494784,
+  "end": 7494880,
+  "file": "./brute_listener_api.go",
+  "line": 1303
+ },
+ {
+  "name": "main.log_file_upload",
+  "start": 7494880,
+  "end": 7495840,
+  "file": "./brute_listener_api.go",
+  "line": 1410
+ },
+ {
+  "name": "main.process_badger_upload",
+  "start": 7495840,
+  "end": 7500192,
+  "file": "./brute_listener_api.go",
+  "line": 1426
+ },
+ {
+  "name": "main.process_badger_upload.func4",
+  "start": 7500192,
+  "end": 7500288,
+  "file": "./brute_listener_api.go",
+  "line": 1512
+ },
+ {
+  "name": "main.process_badger_upload.func3",
+  "start": 7500288,
+  "end": 7500384,
+  "file": "./brute_listener_api.go",
+  "line": 1497
+ },
+ {
+  "name": "main.process_badger_upload.func2",
+  "start": 7500384,
+  "end": 7500480,
+  "file": "./brute_listener_api.go",
+  "line": 1483
+ },
+ {
+  "name": "main.process_badger_upload.func1",
+  "start": 7500480,
+  "end": 7500576,
+  "file": "./brute_listener_api.go",
+  "line": 1463
+ },
+ {
+  "name": "main.process_badger_checkin",
+  "start": 7500576,
+  "end": 7506304,
+  "file": "./brute_listener_api.go",
+  "line": 1535
+ },
+ {
+  "name": "main.process_badger_checkin.func5",
+  "start": 7506304,
+  "end": 7506400,
+  "file": "./brute_listener_api.go",
+  "line": 1655
+ },
+ {
+  "name": "main.process_badger_checkin.func4",
+  "start": 7506400,
+  "end": 7506496,
+  "file": "./brute_listener_api.go",
+  "line": 1631
+ },
+ {
+  "name": "main.process_badger_checkin.func3",
+  "start": 7506496,
+  "end": 7506592,
+  "file": "./brute_listener_api.go",
+  "line": 1585
+ },
+ {
+  "name": "main.process_badger_checkin.func2",
+  "start": 7506592,
+  "end": 7506720,
+  "file": "./brute_listener_api.go",
+  "line": 1576
+ },
+ {
+  "name": "main.process_badger_checkin.func1",
+  "start": 7506720,
+  "end": 7506816,
+  "file": "./brute_listener_api.go",
+  "line": 1546
+ },
+ {
+  "name": "main.(*c2_arghandler).http_request_handler",
+  "start": 7506816,
+  "end": 7520640,
+  "file": "./brute_listener_api.go",
+  "line": 1661
+ },
+ {
+  "name": "main.(*c2_arghandler).http_request_handler.func10",
+  "start": 7520640,
+  "end": 7520736,
+  "file": "./brute_listener_api.go",
+  "line": 1922
+ },
+ {
+  "name": "main.(*c2_arghandler).http_request_handler.func9",
+  "start": 7520736,
+  "end": 7520832,
+  "file": "./brute_listener_api.go",
+  "line": 1904
+ },
+ {
+  "name": "main.(*c2_arghandler).http_request_handler.func8",
+  "start": 7520832,
+  "end": 7520928,
+  "file": "./brute_listener_api.go",
+  "line": 1885
+ },
+ {
+  "name": "main.(*c2_arghandler).http_request_handler.func7",
+  "start": 7520928,
+  "end": 7521024,
+  "file": "./brute_listener_api.go",
+  "line": 1840
+ },
+ {
+  "name": "main.(*c2_arghandler).http_request_handler.func5",
+  "start": 7521024,
+  "end": 7521120,
+  "file": "./brute_listener_api.go",
+  "line": 1832
+ },
+ {
+  "name": "main.(*c2_arghandler).http_request_handler.func4",
+  "start": 7521120,
+  "end": 7521216,
+  "file": "./brute_listener_api.go",
+  "line": 1827
+ },
+ {
+  "name": "main.(*c2_arghandler).http_request_handler.func3",
+  "start": 7521216,
+  "end": 7521312,
+  "file": "./brute_listener_api.go",
+  "line": 1794
+ },
+ {
+  "name": "main.(*c2_arghandler).http_request_handler.func1",
+  "start": 7521312,
+  "end": 7521408,
+  "file": "./brute_listener_api.go",
+  "line": 1749
+ },
+ {
+  "name": "main.deauth_badger_handler",
+  "start": 7521408,
+  "end": 7524384,
+  "file": "./brute_listener_api.go",
+  "line": 1940
+ },
+ {
+  "name": "main.deauth_badger_handler.func2",
+  "start": 7524384,
+  "end": 7524480,
+  "file": "./brute_listener_api.go",
+  "line": 1987
+ },
+ {
+  "name": "main.deauth_badger_handler.func1",
+  "start": 7524480,
+  "end": 7524576,
+  "file": "./brute_listener_api.go",
+  "line": 1970
+ },
+ {
+  "name": "main.x_forwarded_for_logger",
+  "start": 7524576,
+  "end": 7525088,
+  "file": "./brute_listener_api.go",
+  "line": 1990
+ },
+ {
+  "name": "main.root_uri_handler",
+  "start": 7525088,
+  "end": 7527904,
+  "file": "./brute_listener_api.go",
+  "line": 2002
+ },
+ {
+  "name": "main.root_uri_handler.func2",
+  "start": 7527904,
+  "end": 7528000,
+  "file": "./brute_listener_api.go",
+  "line": 2050
+ },
+ {
+  "name": "main.root_uri_handler.func1",
+  "start": 7528000,
+  "end": 7528096,
+  "file": "./brute_listener_api.go",
+  "line": 2047
+ },
+ {
+  "name": "main.dns_payload_body_handler",
+  "start": 7528096,
+  "end": 7532384,
+  "file": "./brute_listener_api.go",
+  "line": 2053
+ },
+ {
+  "name": "main.dns_payload_body_handler.func1",
+  "start": 7532384,
+  "end": 7532480,
+  "file": "./brute_listener_api.go",
+  "line": 2116
+ },
+ {
+  "name": "main.handle_final_dnsA_requests",
+  "start": 7532480,
+  "end": 7535584,
+  "file": "./brute_listener_api.go",
+  "line": 2140
+ },
+ {
+  "name": "main.handle_final_dnsA_requests.func1",
+  "start": 7535584,
+  "end": 7535680,
+  "file": "./brute_listener_api.go",
+  "line": 2158
+ },
+ {
+  "name": "main.handle_existing_dnsA_requests",
+  "start": 7535680,
+  "end": 7537856,
+  "file": "./brute_listener_api.go",
+  "line": 2202
+ },
+ {
+  "name": "main.handle_existing_dnsA_requests.func1",
+  "start": 7537856,
+  "end": 7537952,
+  "file": "./brute_listener_api.go",
+  "line": 2225
+ },
+ {
+  "name": "main.handle_new_dnsA_requests",
+  "start": 7537952,
+  "end": 7539392,
+  "file": "./brute_listener_api.go",
+  "line": 2244
+ },
+ {
+  "name": "main.handle_new_dnsA_requests.func1",
+  "start": 7539392,
+  "end": 7539488,
+  "file": "./brute_listener_api.go",
+  "line": 2255
+ },
+ {
+  "name": "main.handle_dnsA_requests",
+  "start": 7539488,
+  "end": 7541280,
+  "file": "./brute_listener_api.go",
+  "line": 2268
+ },
+ {
+  "name": "main.handle_dnsA_requests.func1",
+  "start": 7541280,
+  "end": 7541376,
+  "file": "./brute_listener_api.go",
+  "line": 2312
+ },
+ {
+  "name": "main.handle_existing_dnsTXT_requests",
+  "start": 7541376,
+  "end": 7544096,
+  "file": "./brute_listener_api.go",
+  "line": 2322
+ },
+ {
+  "name": "main.handle_existing_dnsTXT_requests.func5",
+  "start": 7544096,
+  "end": 7544192,
+  "file": "./brute_listener_api.go",
+  "line": 2373
+ },
+ {
+  "name": "main.handle_existing_dnsTXT_requests.func4",
+  "start": 7544192,
+  "end": 7544288,
+  "file": "./brute_listener_api.go",
+  "line": 2366
+ },
+ {
+  "name": "main.handle_new_dnsTXT_requests",
+  "start": 7544288,
+  "end": 7545376,
+  "file": "./brute_listener_api.go",
+  "line": 2381
+ },
+ {
+  "name": "main.handle_new_dnsTXT_requests.func2",
+  "start": 7545376,
+  "end": 7545472,
+  "file": "./brute_listener_api.go",
+  "line": 2396
+ },
+ {
+  "name": "main.handle_dnsTXT_requests",
+  "start": 7545472,
+  "end": 7546848,
+  "file": "./brute_listener_api.go",
+  "line": 2401
+ },
+ {
+  "name": "main.handle_dnsTXT_requests.func1",
+  "start": 7546848,
+  "end": 7546944,
+  "file": "./brute_listener_api.go",
+  "line": 2432
+ },
+ {
+  "name": "main.(*c2_arghandler).dns_request_handler",
+  "start": 7546944,
+  "end": 7547712,
+  "file": "./brute_listener_api.go",
+  "line": 2440
+ },
+ {
+  "name": "main.run_dns_listener",
+  "start": 7547712,
+  "end": 7550208,
+  "file": "./brute_listener_api.go",
+  "line": 2466
+ },
+ {
+  "name": "main.run_dns_listener.func2",
+  "start": 7550208,
+  "end": 7550528,
+  "file": "./brute_listener_api.go",
+  "line": 2523
+ },
+ {
+  "name": "main.run_dns_listener.func2.1",
+  "start": 7550528,
+  "end": 7550624,
+  "file": "./brute_listener_api.go",
+  "line": 2527
+ },
+ {
+  "name": "main.run_dns_listener.func3",
+  "start": 7550624,
+  "end": 7550720,
+  "file": "./brute_listener_api.go",
+  "line": 2522
+ },
+ {
+  "name": "main.run_dns_listener.func1",
+  "start": 7550720,
+  "end": 7552384,
+  "file": "./brute_listener_api.go",
+  "line": 2476
+ },
+ {
+  "name": "main.run_http_listener",
+  "start": 7552384,
+  "end": 7555648,
+  "file": "./brute_listener_api.go",
+  "line": 2546
+ },
+ {
+  "name": "main.run_http_listener.func8",
+  "start": 7555648,
+  "end": 7555744,
+  "file": "./brute_listener_api.go",
+  "line": 2681
+ },
+ {
+  "name": "main.run_http_listener.func3",
+  "start": 7555744,
+  "end": 7556736,
+  "file": "./brute_listener_api.go",
+  "line": 2651
+ },
+ {
+  "name": "main.run_http_listener.func3.1",
+  "start": 7556736,
+  "end": 7556832,
+  "file": "./brute_listener_api.go",
+  "line": 2654
+ },
+ {
+  "name": "main.run_http_listener.func6",
+  "start": 7556832,
+  "end": 7556928,
+  "file": "./brute_listener_api.go",
+  "line": 2650
+ },
+ {
+  "name": "main.run_http_listener.func2",
+  "start": 7556928,
+  "end": 7557888,
+  "file": "./brute_listener_api.go",
+  "line": 2613
+ },
+ {
+  "name": "main.run_http_listener.func2.1",
+  "start": 7557888,
+  "end": 7557984,
+  "file": "./brute_listener_api.go",
+  "line": 2616
+ },
+ {
+  "name": "main.run_http_listener.func4",
+  "start": 7557984,
+  "end": 7558080,
+  "file": "./brute_listener_api.go",
+  "line": 2612
+ },
+ {
+  "name": "main.run_http_listener.func1",
+  "start": 7558080,
+  "end": 7559872,
+  "file": "./brute_listener_api.go",
+  "line": 2554
+ },
+ {
+  "name": "main.run_http_listener.func1.1",
+  "start": 7559872,
+  "end": 7559968,
+  "file": "./brute_listener_api.go",
+  "line": 2583
+ },
+ {
+  "name": "main.br_stoplistener",
+  "start": 7559968,
+  "end": 7565280,
+  "file": "./brute_listener_api.go",
+  "line": 2692
+ },
+ {
+  "name": "main.br_stoplistener.func2",
+  "start": 7565280,
+  "end": 7565376,
+  "file": "./brute_listener_api.go",
+  "line": 2780
+ },
+ {
+  "name": "main.br_stoplistener.func1",
+  "start": 7565376,
+  "end": 7565664,
+  "file": "./brute_listener_api.go",
+  "line": 2725
+ },
+ {
+  "name": "main.br_listlistener",
+  "start": 7565664,
+  "end": 7566176,
+  "file": "./brute_listener_api.go",
+  "line": 2822
+ },
+ {
+  "name": "main.br_edit_listener",
+  "start": 7566176,
+  "end": 7567776,
+  "file": "./brute_listener_api.go",
+  "line": 2834
+ },
+ {
+  "name": "main.verify_listener_uri",
+  "start": 7567776,
+  "end": 7568576,
+  "file": "./brute_listener_api.go",
+  "line": 2864
+ },
+ {
+  "name": "main.br_addlisteneruri",
+  "start": 7568576,
+  "end": 7574080,
+  "file": "./brute_listener_api.go",
+  "line": 2916
+ },
+ {
+  "name": "main.br_addlisteneruri.func7",
+  "start": 7574080,
+  "end": 7574176,
+  "file": "./brute_listener_api.go",
+  "line": 3041
+ },
+ {
+  "name": "main.br_addlisteneruri.func5",
+  "start": 7574176,
+  "end": 7574272,
+  "file": "./brute_listener_api.go",
+  "line": 3013
+ },
+ {
+  "name": "main.br_addlisteneruri.func4",
+  "start": 7574272,
+  "end": 7574368,
+  "file": "./brute_listener_api.go",
+  "line": 3010
+ },
+ {
+  "name": "main.br_addlisteneruri.func3",
+  "start": 7574368,
+  "end": 7574464,
+  "file": "./brute_listener_api.go",
+  "line": 3004
+ },
+ {
+  "name": "main.br_addlisteneruri.func2",
+  "start": 7574464,
+  "end": 7574560,
+  "file": "./brute_listener_api.go",
+  "line": 2997
+ },
+ {
+  "name": "main.write_download_buffer",
+  "start": 7574560,
+  "end": 7577792,
+  "file": "./brute_listener_api.go",
+  "line": 3049
+ },
+ {
+  "name": "main.write_download_buffer.func8",
+  "start": 7577792,
+  "end": 7577888,
+  "file": "./brute_listener_api.go",
+  "line": 3120
+ },
+ {
+  "name": "main.write_download_buffer.func7",
+  "start": 7577888,
+  "end": 7577984,
+  "file": "./brute_listener_api.go",
+  "line": 3114
+ },
+ {
+  "name": "main.write_download_buffer.func6",
+  "start": 7577984,
+  "end": 7578080,
+  "file": "./brute_listener_api.go",
+  "line": 3111
+ },
+ {
+  "name": "main.write_download_buffer.func5",
+  "start": 7578080,
+  "end": 7578176,
+  "file": "./brute_listener_api.go",
+  "line": 3108
+ },
+ {
+  "name": "main.write_download_buffer.func4",
+  "start": 7578176,
+  "end": 7578272,
+  "file": "./brute_listener_api.go",
+  "line": 3101
+ },
+ {
+  "name": "main.write_download_buffer.func3",
+  "start": 7578272,
+  "end": 7578368,
+  "file": "./brute_listener_api.go",
+  "line": 3071
+ },
+ {
+  "name": "main.write_download_buffer.func2",
+  "start": 7578368,
+  "end": 7578464,
+  "file": "./brute_listener_api.go",
+  "line": 3058
+ },
+ {
+  "name": "main.write_download_buffer.func1",
+  "start": 7578464,
+  "end": 7578560,
+  "file": "./brute_listener_api.go",
+  "line": 3052
+ },
+ {
+  "name": "main.(*c2_arghandler).serve_hosted_file",
+  "start": 7578560,
+  "end": 7580448,
+  "file": "./brute_listener_api.go",
+  "line": 3136
+ },
+ {
+  "name": "main.(*c2_arghandler).serve_hosted_file.func5",
+  "start": 7580448,
+  "end": 7580544,
+  "file": "./brute_listener_api.go",
+  "line": 3169
+ },
+ {
+  "name": "main.(*c2_arghandler).serve_hosted_file.func4",
+  "start": 7580544,
+  "end": 7580640,
+  "file": "./brute_listener_api.go",
+  "line": 3165
+ },
+ {
+  "name": "main.(*c2_arghandler).serve_hosted_file.func3",
+  "start": 7580640,
+  "end": 7580736,
+  "file": "./brute_listener_api.go",
+  "line": 3162
+ },
+ {
+  "name": "main.(*c2_arghandler).serve_hosted_file.func2",
+  "start": 7580736,
+  "end": 7580832,
+  "file": "./brute_listener_api.go",
+  "line": 3158
+ },
+ {
+  "name": "main.(*c2_arghandler).serve_hosted_file.func1",
+  "start": 7580832,
+  "end": 7580928,
+  "file": "./brute_listener_api.go",
+  "line": 3154
+ },
+ {
+  "name": "main.br_stophosting",
+  "start": 7580928,
+  "end": 7582848,
+  "file": "./brute_listener_api.go",
+  "line": 3180
+ },
+ {
+  "name": "main.br_stophosting.func2",
+  "start": 7582848,
+  "end": 7582944,
+  "file": "./brute_listener_api.go",
+  "line": 3209
+ },
+ {
+  "name": "main.br_stophosting.func1",
+  "start": 7582944,
+  "end": 7583040,
+  "file": "./brute_listener_api.go",
+  "line": 3193
+ },
+ {
+  "name": "main.br_listhosted",
+  "start": 7583040,
+  "end": 7583744,
+  "file": "./brute_listener_api.go",
+  "line": 3219
+ },
+ {
+  "name": "main.br_listenergraph",
+  "start": 7583744,
+  "end": 7585920,
+  "file": "./brute_listener_api.go",
+  "line": 3235
+ },
+ {
+  "name": "main.br_manage_creds",
+  "start": 7585920,
+  "end": 7587840,
+  "file": "./brute_listener_api.go",
+  "line": 3290
+ },
+ {
+  "name": "main.br_fetch_creds",
+  "start": 7587840,
+  "end": 7588384,
+  "file": "./brute_listener_api.go",
+  "line": 3336
+ },
+ {
+  "name": "main.br_set_payload_config",
+  "start": 7588384,
+  "end": 7589408,
+  "file": "./brute_listener_api.go",
+  "line": 3348
+ },
+ {
+  "name": "main.br_get_fallback_profiles",
+  "start": 7589408,
+  "end": 7590688,
+  "file": "./brute_listener_api.go",
+  "line": 3372
+ },
+ {
+  "name": "main.br_fetch_payload_config",
+  "start": 7590688,
+  "end": 7592768,
+  "file": "./brute_listener_api.go",
+  "line": 3395
+ },
+ {
+  "name": "main.convert_shellcode",
+  "start": 7592768,
+  "end": 7593280,
+  "file": "./brute_listener_api.go",
+  "line": 3431
+ },
+ {
+  "name": "main.br_stage_builder",
+  "start": 7593280,
+  "end": 7598624,
+  "file": "./brute_listener_api.go",
+  "line": 3446
+ },
+ {
+  "name": "main.br_get_stage",
+  "start": 7598624,
+  "end": 7601376,
+  "file": "./brute_listener_api.go",
+  "line": 3575
+ },
+ {
+  "name": "main.br_get_stage.func1",
+  "start": 7601376,
+  "end": 7601472,
+  "file": "./brute_listener_api.go",
+  "line": 3641
+ },
+ {
+  "name": "main.br_set_stage",
+  "start": 7601472,
+  "end": 7603648,
+  "file": "./brute_listener_api.go",
+  "line": 3645
+ },
+ {
+  "name": "main.br_set_stage.func1",
+  "start": 7603648,
+  "end": 7603744,
+  "file": "./brute_listener_api.go",
+  "line": 3692
+ },
+ {
+  "name": "main.br_delete_payload_config",
+  "start": 7603744,
+  "end": 7604768,
+  "file": "./brute_listener_api.go",
+  "line": 3701
+ },
+ {
+  "name": "main.br_set_autoruns",
+  "start": 7604768,
+  "end": 7606496,
+  "file": "./brute_listener_api.go",
+  "line": 3721
+ },
+ {
+  "name": "main.br_set_autoruns.func1",
+  "start": 7606496,
+  "end": 7606592,
+  "file": "./brute_listener_api.go",
+  "line": 3741
+ },
+ {
+  "name": "main.br_fetch_autoruns",
+  "start": 7606592,
+  "end": 7607136,
+  "file": "./brute_listener_api.go",
+  "line": 3746
+ },
+ {
+  "name": "main.br_delete_autoruns",
+  "start": 7607136,
+  "end": 7608288,
+  "file": "./brute_listener_api.go",
+  "line": 3758
+ },
+ {
+  "name": "main.br_payloadgen",
+  "start": 7608288,
+  "end": 7619936,
+  "file": "./brute_listener_api.go",
+  "line": 3779
+ },
+ {
+  "name": "main.br_payloadgen.func16",
+  "start": 7619936,
+  "end": 7620032,
+  "file": "./brute_listener_api.go",
+  "line": 4073
+ },
+ {
+  "name": "main.br_payloadgen.func15",
+  "start": 7620032,
+  "end": 7620128,
+  "file": "./brute_listener_api.go",
+  "line": 4068
+ },
+ {
+  "name": "main.br_payloadgen.func14",
+  "start": 7620128,
+  "end": 7620224,
+  "file": "./brute_listener_api.go",
+  "line": 4042
+ },
+ {
+  "name": "main.br_payloadgen.func12",
+  "start": 7620224,
+  "end": 7620320,
+  "file": "./brute_listener_api.go",
+  "line": 4014
+ },
+ {
+  "name": "main.br_payloadgen.func9",
+  "start": 7620320,
+  "end": 7620416,
+  "file": "./brute_listener_api.go",
+  "line": 3987
+ },
+ {
+  "name": "main.br_payloadgen.func7",
+  "start": 7620416,
+  "end": 7620512,
+  "file": "./brute_listener_api.go",
+  "line": 3929
+ },
+ {
+  "name": "main.br_payloadgen.func6",
+  "start": 7620512,
+  "end": 7620608,
+  "file": "./brute_listener_api.go",
+  "line": 3918
+ },
+ {
+  "name": "main.br_payloadgen.func5",
+  "start": 7620608,
+  "end": 7620704,
+  "file": "./brute_listener_api.go",
+  "line": 3904
+ },
+ {
+  "name": "main.br_payloadgen.func4",
+  "start": 7620704,
+  "end": 7620800,
+  "file": "./brute_listener_api.go",
+  "line": 3894
+ },
+ {
+  "name": "main.br_payloadgen.func3",
+  "start": 7620800,
+  "end": 7620896,
+  "file": "./brute_listener_api.go",
+  "line": 3882
+ },
+ {
+  "name": "main.br_payloadgen.func1",
+  "start": 7620896,
+  "end": 7620992,
+  "file": "./brute_listener_api.go",
+  "line": 3826
+ },
+ {
+  "name": "main.br_mark_dead",
+  "start": 7620992,
+  "end": 7621888,
+  "file": "./brute_listener_api.go",
+  "line": 4088
+ },
+ {
+  "name": "main.br_manage_webhook",
+  "start": 7621888,
+  "end": 7624256,
+  "file": "./brute_listener_api.go",
+  "line": 4109
+ },
+ {
+  "name": "main.br_manage_webhook.func2",
+  "start": 7624256,
+  "end": 7624352,
+  "file": "./brute_listener_api.go",
+  "line": 4145
+ },
+ {
+  "name": "main.br_manage_webhook.func1",
+  "start": 7624352,
+  "end": 7624448,
+  "file": "./brute_listener_api.go",
+  "line": 4132
+ },
+ {
+  "name": "main.webhook_connect",
+  "start": 7624448,
+  "end": 7626816,
+  "file": "./brute_listener_api.go",
+  "line": 4154
+ },
+ {
+  "name": "main.webhook_connect.func2",
+  "start": 7626816,
+  "end": 7626912,
+  "file": "./brute_listener_api.go",
+  "line": 4191
+ },
+ {
+  "name": "main.webhook_connect.func1",
+  "start": 7626912,
+  "end": 7627008,
+  "file": "./brute_listener_api.go",
+  "line": 4171
+ },
+ {
+  "name": "main.process_badger_output",
+  "start": 7627008,
+  "end": 7759136,
+  "file": "./brute_listener_api.go",
+  "line": 4196
+ },
+ {
+  "name": "main.process_badger_output.func20",
+  "start": 7759136,
+  "end": 7759232,
+  "file": "./brute_listener_api.go",
+  "line": 7259
+ },
+ {
+  "name": "main.process_badger_output.func19",
+  "start": 7759232,
+  "end": 7759328,
+  "file": "./brute_listener_api.go",
+  "line": 7254
+ },
+ {
+  "name": "main.process_badger_output.func18",
+  "start": 7759328,
+  "end": 7759424,
+  "file": "./brute_listener_api.go",
+  "line": 7248
+ },
+ {
+  "name": "main.process_badger_output.func17",
+  "start": 7759424,
+  "end": 7759520,
+  "file": "./brute_listener_api.go",
+  "line": 7242
+ },
+ {
+  "name": "main.process_badger_output.func16",
+  "start": 7759520,
+  "end": 7759616,
+  "file": "./brute_listener_api.go",
+  "line": 6569
+ },
+ {
+  "name": "main.process_badger_output.func15",
+  "start": 7759616,
+  "end": 7759712,
+  "file": "./brute_listener_api.go",
+  "line": 5346
+ },
+ {
+  "name": "main.process_badger_output.func14",
+  "start": 7759712,
+  "end": 7759808,
+  "file": "./brute_listener_api.go",
+  "line": 5116
+ },
+ {
+  "name": "main.process_badger_output.func12",
+  "start": 7759808,
+  "end": 7759904,
+  "file": "./brute_listener_api.go",
+  "line": 4895
+ },
+ {
+  "name": "main.process_badger_output.func11",
+  "start": 7759904,
+  "end": 7760000,
+  "file": "./brute_listener_api.go",
+  "line": 4889
+ },
+ {
+  "name": "main.process_badger_output.func10",
+  "start": 7760000,
+  "end": 7760096,
+  "file": "./brute_listener_api.go",
+  "line": 4860
+ },
+ {
+  "name": "main.process_badger_output.func9",
+  "start": 7760096,
+  "end": 7760192,
+  "file": "./brute_listener_api.go",
+  "line": 4854
+ },
+ {
+  "name": "main.process_badger_output.func8",
+  "start": 7760192,
+  "end": 7760288,
+  "file": "./brute_listener_api.go",
+  "line": 4838
+ },
+ {
+  "name": "main.process_badger_output.func7",
+  "start": 7760288,
+  "end": 7760384,
+  "file": "./brute_listener_api.go",
+  "line": 4835
+ },
+ {
+  "name": "main.process_badger_output.func6",
+  "start": 7760384,
+  "end": 7760480,
+  "file": "./brute_listener_api.go",
+  "line": 4831
+ },
+ {
+  "name": "main.process_badger_output.func5",
+  "start": 7760480,
+  "end": 7760576,
+  "file": "./brute_listener_api.go",
+  "line": 4828
+ },
+ {
+  "name": "main.process_badger_output.func4",
+  "start": 7760576,
+  "end": 7760672,
+  "file": "./brute_listener_api.go",
+  "line": 4804
+ },
+ {
+  "name": "main.process_badger_output.func3",
+  "start": 7760672,
+  "end": 7760768,
+  "file": "./brute_listener_api.go",
+  "line": 4801
+ },
+ {
+  "name": "main.process_badger_output.func2",
+  "start": 7760768,
+  "end": 7760864,
+  "file": "./brute_listener_api.go",
+  "line": 4798
+ },
+ {
+  "name": "main.process_badger_output.func1",
+  "start": 7760864,
+  "end": 7760960,
+  "file": "./brute_listener_api.go",
+  "line": 4791
+ },
+ {
+  "name": "main.rportfwd_recv",
+  "start": 7760960,
+  "end": 7761952,
+  "file": "./brute_listener_api.go",
+  "line": 7346
+ },
+ {
+  "name": "main.rportfwd_recv.func1",
+  "start": 7761952,
+  "end": 7762048,
+  "file": "./brute_listener_api.go",
+  "line": 7347
+ },
+ {
+  "name": "main.checkHeaderIp",
+  "start": 7762048,
+  "end": 7762368,
+  "file": "./brute_listener_api.go",
+  "line": 7373
+ },
+ {
+  "name": "main.socks_telemetry_logger",
+  "start": 7762368,
+  "end": 7763712,
+  "file": "./brute_logger.go",
+  "line": 12
+ },
+ {
+  "name": "main.socks_telemetry_logger.func4",
+  "start": 7763808,
+  "end": 7763904,
+  "file": "./brute_logger.go",
+  "line": 28
+ },
+ {
+  "name": "main.verbosity_logger",
+  "start": 7764096,
+  "end": 7765888,
+  "file": "./brute_logger.go",
+  "line": 35
+ },
+ {
+  "name": "main.verbosity_logger.func3",
+  "start": 7765888,
+  "end": 7765984,
+  "file": "./brute_logger.go",
+  "line": 51
+ },
+ {
+  "name": "main.badger_logger",
+  "start": 7766176,
+  "end": 7767584,
+  "file": "./brute_logger.go",
+  "line": 59
+ },
+ {
+  "name": "main.badger_logger.func4",
+  "start": 7767680,
+  "end": 7767776,
+  "file": "./brute_logger.go",
+  "line": 74
+ },
+ {
+  "name": "main.updwload_logger",
+  "start": 7767968,
+  "end": 7769056,
+  "file": "./brute_logger.go",
+  "line": 86
+ },
+ {
+  "name": "main.updwload_logger.func4",
+  "start": 7769152,
+  "end": 7769248,
+  "file": "./brute_logger.go",
+  "line": 101
+ },
+ {
+  "name": "main.broadcast_handler",
+  "start": 7769440,
+  "end": 7770208,
+  "file": "./brute_notify.go",
+  "line": 11
+ },
+ {
+  "name": "main.broadcast_user",
+  "start": 7770208,
+  "end": 7771264,
+  "file": "./brute_notify.go",
+  "line": 38
+ },
+ {
+  "name": "main.broadcast_cmdmap",
+  "start": 7771264,
+  "end": 7772896,
+  "file": "./brute_notify.go",
+  "line": 66
+ },
+ {
+  "name": "main.broadcast_creds",
+  "start": 7772896,
+  "end": 7773376,
+  "file": "./brute_notify.go",
+  "line": 95
+ },
+ {
+  "name": "main.broadcast_listeners",
+  "start": 7773376,
+  "end": 7774016,
+  "file": "./brute_notify.go",
+  "line": 109
+ },
+ {
+  "name": "main.broadcast_dashboard",
+  "start": 7774016,
+  "end": 7777856,
+  "file": "./brute_notify.go",
+  "line": 135
+ },
+ {
+  "name": "main.broadcast_downloads",
+  "start": 7777856,
+  "end": 7778336,
+  "file": "./brute_notify.go",
+  "line": 180
+ },
+ {
+  "name": "main.broadcast_watchlist",
+  "start": 7778336,
+  "end": 7778752,
+  "file": "./brute_notify.go",
+  "line": 192
+ },
+ {
+  "name": "main.broadcast_badger_terminal_meta",
+  "start": 7778752,
+  "end": 7779392,
+  "file": "./brute_notify.go",
+  "line": 202
+ },
+ {
+  "name": "main.make_nec_Dirs",
+  "start": 7779392,
+  "end": 7779840,
+  "file": "./brute_ratel.go",
+  "line": 28
+ },
+ {
+  "name": "main.verify_ssl_certificate",
+  "start": 7779840,
+  "end": 7780352,
+  "file": "./brute_ratel.go",
+  "line": 40
+ },
+ {
+  "name": "main.br_handler_api",
+  "start": 7780352,
+  "end": 7781120,
+  "file": "./brute_ratel.go",
+  "line": 65
+ },
+ {
+  "name": "main.register_rdll_commands",
+  "start": 7781216,
+  "end": 7784480,
+  "file": "./brute_ratel.go",
+  "line": 79
+ },
+ {
+  "name": "main.register_rdll_commands.func1",
+  "start": 7784480,
+  "end": 7784576,
+  "file": "./brute_ratel.go",
+  "line": 97
+ },
+ {
+  "name": "main.register_exe_commands",
+  "start": 7784576,
+  "end": 7787168,
+  "file": "./brute_ratel.go",
+  "line": 171
+ },
+ {
+  "name": "main.register_exe_commands.func1",
+  "start": 7787168,
+  "end": 7787264,
+  "file": "./brute_ratel.go",
+  "line": 189
+ },
+ {
+  "name": "main.register_pe_commands",
+  "start": 7787264,
+  "end": 7789664,
+  "file": "./brute_ratel.go",
+  "line": 252
+ },
+ {
+  "name": "main.register_pe_commands.func1",
+  "start": 7789664,
+  "end": 7789760,
+  "file": "./brute_ratel.go",
+  "line": 261
+ },
+ {
+  "name": "main.register_pe_inline_commands",
+  "start": 7789760,
+  "end": 7792160,
+  "file": "./brute_ratel.go",
+  "line": 325
+ },
+ {
+  "name": "main.register_pe_inline_commands.func1",
+  "start": 7792160,
+  "end": 7792256,
+  "file": "./brute_ratel.go",
+  "line": 334
+ },
+ {
+  "name": "main.register_obj_commands",
+  "start": 7792256,
+  "end": 7794848,
+  "file": "./brute_ratel.go",
+  "line": 397
+ },
+ {
+  "name": "main.register_obj_commands.func1",
+  "start": 7794848,
+  "end": 7794944,
+  "file": "./brute_ratel.go",
+  "line": 415
+ },
+ {
+  "name": "main.register_psexec",
+  "start": 7794944,
+  "end": 7795744,
+  "file": "./brute_ratel.go",
+  "line": 478
+ },
+ {
+  "name": "main.ratel_config_parser",
+  "start": 7795744,
+  "end": 7832224,
+  "file": "./brute_ratel.go",
+  "line": 497
+ },
+ {
+  "name": "main.ratel_config_parser.func5",
+  "start": 7832224,
+  "end": 7832320,
+  "file": "./brute_ratel.go",
+  "line": 1084
+ },
+ {
+  "name": "main.ratel_config_parser.func4",
+  "start": 7832320,
+  "end": 7832416,
+  "file": "./brute_ratel.go",
+  "line": 961
+ },
+ {
+  "name": "main.ratel_config_parser.func3",
+  "start": 7832416,
+  "end": 7832512,
+  "file": "./brute_ratel.go",
+  "line": 550
+ },
+ {
+  "name": "main.get_local_ips",
+  "start": 7832512,
+  "end": 7833184,
+  "file": "./brute_ratel.go",
+  "line": 1253
+ },
+ {
+  "name": "main.make_nec_Maps",
+  "start": 7833184,
+  "end": 7834816,
+  "file": "./brute_ratel.go",
+  "line": 1286
+ },
+ {
+  "name": "main.check_deps",
+  "start": 7834816,
+  "end": 7835456,
+  "file": "./brute_ratel.go",
+  "line": 1347
+ },
+ {
+  "name": "main.printDefaultHelp",
+  "start": 7835456,
+  "end": 7835616,
+  "file": "./brute_ratel.go",
+  "line": 1362
+ },
+ {
+  "name": "main.getUidSum",
+  "start": 7835616,
+  "end": 7836416,
+  "file": "./brute_ratel.go",
+  "line": 1367
+ },
+ {
+  "name": "main.throwPackageError",
+  "start": 7836416,
+  "end": 7836544,
+  "file": "./brute_ratel.go",
+  "line": 1394
+ },
+ {
+  "name": "main.main",
+  "start": 7836544,
+  "end": 7850624,
+  "file": "./brute_ratel.go",
+  "line": 1399
+ },
+ {
+  "name": "main.main.func7",
+  "start": 7850624,
+  "end": 7861152,
+  "file": "./brute_ratel.go",
+  "line": 1884
+ },
+ {
+  "name": "main.main.func11",
+  "start": 7861152,
+  "end": 7861248,
+  "file": "./brute_ratel.go",
+  "line": 1866
+ },
+ {
+  "name": "main.main.func10",
+  "start": 7861248,
+  "end": 7861344,
+  "file": "./brute_ratel.go",
+  "line": 1845
+ },
+ {
+  "name": "main.main.func9",
+  "start": 7861344,
+  "end": 7861440,
+  "file": "./brute_ratel.go",
+  "line": 1796
+ },
+ {
+  "name": "main.main.func2",
+  "start": 7861440,
+  "end": 7862848,
+  "file": "./brute_ratel.go",
+  "line": 1491
+ },
+ {
+  "name": "main.main.func2.5",
+  "start": 7862848,
+  "end": 7862944,
+  "file": "./brute_ratel.go",
+  "line": 1602
+ },
+ {
+  "name": "main.main.func8",
+  "start": 7862944,
+  "end": 7863040,
+  "file": "./brute_ratel.go",
+  "line": 1463
+ },
+ {
+  "name": "main.write_websocket",
+  "start": 7863040,
+  "end": 7863488,
+  "file": "./brute_server_api.go",
+  "line": 20
+ },
+ {
+  "name": "main.write_websocket.func1",
+  "start": 7863488,
+  "end": 7863584,
+  "file": "./brute_server_api.go",
+  "line": 26
+ },
+ {
+  "name": "main.send_download_file",
+  "start": 7863584,
+  "end": 7866592,
+  "file": "./brute_server_api.go",
+  "line": 32
+ },
+ {
+  "name": "main.send_download_file.func6",
+  "start": 7866592,
+  "end": 7866688,
+  "file": "./brute_server_api.go",
+  "line": 100
+ },
+ {
+  "name": "main.send_download_file.func5",
+  "start": 7866688,
+  "end": 7866784,
+  "file": "./brute_server_api.go",
+  "line": 89
+ },
+ {
+  "name": "main.send_download_file.func4",
+  "start": 7866784,
+  "end": 7866880,
+  "file": "./brute_server_api.go",
+  "line": 80
+ },
+ {
+  "name": "main.send_download_file.func3",
+  "start": 7866880,
+  "end": 7866976,
+  "file": "./brute_server_api.go",
+  "line": 75
+ },
+ {
+  "name": "main.send_download_file.func2",
+  "start": 7866976,
+  "end": 7867072,
+  "file": "./brute_server_api.go",
+  "line": 54
+ },
+ {
+  "name": "main.send_download_file.func1",
+  "start": 7867072,
+  "end": 7867168,
+  "file": "./brute_server_api.go",
+  "line": 49
+ },
+ {
+  "name": "main.br_fetch_log_list",
+  "start": 7867168,
+  "end": 7871680,
+  "file": "./brute_server_api.go",
+  "line": 109
+ },
+ {
+  "name": "main.br_fetch_log_list.func6",
+  "start": 7871680,
+  "end": 7871776,
+  "file": "./brute_server_api.go",
+  "line": 184
+ },
+ {
+  "name": "main.br_fetch_log_list.func5",
+  "start": 7871776,
+  "end": 7871872,
+  "file": "./brute_server_api.go",
+  "line": 166
+ },
+ {
+  "name": "main.br_fetch_log_list.func4",
+  "start": 7871872,
+  "end": 7871968,
+  "file": "./brute_server_api.go",
+  "line": 163
+ },
+ {
+  "name": "main.br_fetch_log_list.func3",
+  "start": 7871968,
+  "end": 7872064,
+  "file": "./brute_server_api.go",
+  "line": 155
+ },
+ {
+  "name": "main.br_fetch_log_list.func2",
+  "start": 7872064,
+  "end": 7872160,
+  "file": "./brute_server_api.go",
+  "line": 147
+ },
+ {
+  "name": "main.loopDirListing",
+  "start": 7872160,
+  "end": 7873792,
+  "file": "./brute_server_api.go",
+  "line": 198
+ },
+ {
+  "name": "main.loopDirListing.func2",
+  "start": 7873792,
+  "end": 7873888,
+  "file": "./brute_server_api.go",
+  "line": 213
+ },
+ {
+  "name": "main.loopDirListing.func1",
+  "start": 7873888,
+  "end": 7873984,
+  "file": "./brute_server_api.go",
+  "line": 204
+ },
+ {
+  "name": "main.loopDirListing_basic",
+  "start": 7873984,
+  "end": 7875104,
+  "file": "./brute_server_api.go",
+  "line": 229
+ },
+ {
+  "name": "main.loopDirListing_basic.func1",
+  "start": 7875104,
+  "end": 7875200,
+  "file": "./brute_server_api.go",
+  "line": 243
+ },
+ {
+  "name": "main.br_serverconf",
+  "start": 7875200,
+  "end": 7886336,
+  "file": "./brute_server_api.go",
+  "line": 254
+ },
+ {
+  "name": "main.br_serverconf.func1",
+  "start": 7886336,
+  "end": 7886432,
+  "file": "./brute_server_api.go",
+  "line": 344
+ },
+ {
+  "name": "main.parseMITREmap",
+  "start": 7886432,
+  "end": 7888608,
+  "file": "./brute_server_api.go",
+  "line": 400
+ },
+ {
+  "name": "main.br_full_mitre_mapping",
+  "start": 7888608,
+  "end": 7889216,
+  "file": "./brute_server_api.go",
+  "line": 428
+ },
+ {
+  "name": "main.br_change_rootpage",
+  "start": 7889216,
+  "end": 7890080,
+  "file": "./brute_server_api.go",
+  "line": 442
+ },
+ {
+  "name": "main.ws_api_listener",
+  "start": 7890080,
+  "end": 7892512,
+  "file": "./brute_server_api.go",
+  "line": 462
+ },
+ {
+  "name": "main.ws_api_listener.func1",
+  "start": 7892512,
+  "end": 7892608,
+  "file": "./brute_server_api.go",
+  "line": 467
+ },
+ {
+  "name": "main.br_securechat",
+  "start": 7892608,
+  "end": 7894624,
+  "file": "./brute_server_api.go",
+  "line": 619
+ },
+ {
+  "name": "main.br_securechat.func4",
+  "start": 7894624,
+  "end": 7894720,
+  "file": "./brute_server_api.go",
+  "line": 663
+ },
+ {
+  "name": "main.br_securechat.func3",
+  "start": 7894720,
+  "end": 7894816,
+  "file": "./brute_server_api.go",
+  "line": 651
+ },
+ {
+  "name": "main.br_securechat.func2",
+  "start": 7894816,
+  "end": 7894912,
+  "file": "./brute_server_api.go",
+  "line": 626
+ },
+ {
+  "name": "main.br_securechat.func1",
+  "start": 7894912,
+  "end": 7895008,
+  "file": "./brute_server_api.go",
+  "line": 622
+ },
+ {
+  "name": "main.secure_user_comm",
+  "start": 7895008,
+  "end": 7897504,
+  "file": "./brute_server_api.go",
+  "line": 676
+ },
+ {
+  "name": "main.secure_user_comm.func6",
+  "start": 7897504,
+  "end": 7897600,
+  "file": "./brute_server_api.go",
+  "line": 724
+ },
+ {
+  "name": "main.secure_user_comm.func5",
+  "start": 7897600,
+  "end": 7897696,
+  "file": "./brute_server_api.go",
+  "line": 711
+ },
+ {
+  "name": "main.secure_user_comm.func4",
+  "start": 7897696,
+  "end": 7897792,
+  "file": "./brute_server_api.go",
+  "line": 705
+ },
+ {
+  "name": "main.secure_user_comm.func3",
+  "start": 7897792,
+  "end": 7897888,
+  "file": "./brute_server_api.go",
+  "line": 695
+ },
+ {
+  "name": "main.secure_user_comm.func2",
+  "start": 7897888,
+  "end": 7897984,
+  "file": "./brute_server_api.go",
+  "line": 684
+ },
+ {
+  "name": "main.secure_user_comm.func1",
+  "start": 7897984,
+  "end": 7898080,
+  "file": "./brute_server_api.go",
+  "line": 677
+ },
+ {
+  "name": "main.br_user_activity",
+  "start": 7898080,
+  "end": 7898784,
+  "file": "./brute_server_api.go",
+  "line": 731
+ },
+ {
+  "name": "main.br_mitre_activity",
+  "start": 7898784,
+  "end": 7899808,
+  "file": "./brute_server_api.go",
+  "line": 745
+ },
+ {
+  "name": "main.br_psexecconfig",
+  "start": 7899808,
+  "end": 7901376,
+  "file": "./brute_server_api.go",
+  "line": 767
+ },
+ {
+  "name": "main.br_autorun_configsaver",
+  "start": 7901376,
+  "end": 7906688,
+  "file": "./brute_server_api.go",
+  "line": 805
+ },
+ {
+  "name": "main.br_autorun_configsaver.func2",
+  "start": 7906688,
+  "end": 7906784,
+  "file": "./brute_server_api.go",
+  "line": 921
+ },
+ {
+  "name": "main.br_autorun_configsaver.func1",
+  "start": 7906784,
+  "end": 7906880,
+  "file": "./brute_server_api.go",
+  "line": 917
+ },
+ {
+  "name": "main.br_set_badger_color",
+  "start": 7906880,
+  "end": 7908544,
+  "file": "./brute_server_api.go",
+  "line": 931
+ },
+ {
+  "name": "main.br_load_clickscript",
+  "start": 7908544,
+  "end": 7910688,
+  "file": "./brute_server_api.go",
+  "line": 974
+ },
+ {
+  "name": "main.br_load_clickscript.func1",
+  "start": 7910688,
+  "end": 7910784,
+  "file": "./brute_server_api.go",
+  "line": 1007
+ },
+ {
+  "name": "main.br_list_tcppivots",
+  "start": 7910784,
+  "end": 7911616,
+  "file": "./brute_server_api.go",
+  "line": 1013
+ },
+ {
+  "name": "main.br_add_note",
+  "start": 7911616,
+  "end": 7913504,
+  "file": "./brute_server_api.go",
+  "line": 1030
+ },
+ {
+  "name": "main.br_add_remove_bgr",
+  "start": 7913504,
+  "end": 7914720,
+  "file": "./brute_server_api.go",
+  "line": 1068
+ },
+ {
+  "name": "main.br_get_rportfwd",
+  "start": 7914720,
+  "end": 7915488,
+  "file": "./brute_server_api.go",
+  "line": 1099
+ },
+ {
+  "name": "main.addToBadgerMeta",
+  "start": 7915488,
+  "end": 7916128,
+  "file": "./brute_server_api.go",
+  "line": 1116
+ },
+ {
+  "name": "main.br_add_command_registry",
+  "start": 7916128,
+  "end": 7917440,
+  "file": "./brute_server_api.go",
+  "line": 1129
+ },
+ {
+  "name": "main.br_add_command_registry.func5",
+  "start": 7917440,
+  "end": 7917536,
+  "file": "./brute_server_api.go",
+  "line": 1162
+ },
+ {
+  "name": "main.br_add_command_registry.func4",
+  "start": 7917536,
+  "end": 7917632,
+  "file": "./brute_server_api.go",
+  "line": 1155
+ },
+ {
+  "name": "main.br_add_command_registry.func3",
+  "start": 7917632,
+  "end": 7917728,
+  "file": "./brute_server_api.go",
+  "line": 1148
+ },
+ {
+  "name": "main.br_add_command_registry.func2",
+  "start": 7917728,
+  "end": 7917824,
+  "file": "./brute_server_api.go",
+  "line": 1141
+ },
+ {
+  "name": "main.br_add_command_registry.func1",
+  "start": 7917824,
+  "end": 7917920,
+  "file": "./brute_server_api.go",
+  "line": 1134
+ },
+ {
+  "name": "main.get_jmp_opcode",
+  "start": 7917920,
+  "end": 7918752,
+  "file": "./brute_posis.go",
+  "line": 50
+ },
+ {
+  "name": "main.bytes_to_opcode64",
+  "start": 7918752,
+  "end": 7919968,
+  "file": "./brute_posis.go",
+  "line": 151
+ },
+ {
+  "name": "main.bytes_to_opcode86",
+  "start": 7919968,
+  "end": 7921280,
+  "file": "./brute_posis.go",
+  "line": 176
+ },
+ {
+  "name": "main.pe2shellcode",
+  "start": 7921280,
+  "end": 7922304,
+  "file": "./brute_posis.go",
+  "line": 206
+ },
+ {
+  "name": "main.glob..func1",
+  "start": 7922304,
+  "end": 7922336,
+  "file": "./brute_vars.go",
+  "line": 553
+ },
+ {
+  "name": "main.br_get_socks",
+  "start": 7922336,
+  "end": 7923200,
+  "file": "./brute_socksbuiltin.go",
+  "line": 15
+ },
+ {
+  "name": "main.br_stop_socks",
+  "start": 7923200,
+  "end": 7923936,
+  "file": "./brute_socksbuiltin.go",
+  "line": 32
+ },
+ {
+  "name": "main.br_stop_socks.func1",
+  "start": 7923936,
+  "end": 7924032,
+  "file": "./brute_socksbuiltin.go",
+  "line": 41
+ },
+ {
+  "name": "main.tunnelSocks5Udp",
+  "start": 7924032,
+  "end": 7926784,
+  "file": "./brute_socksbuiltin.go",
+  "line": 47
+ },
+ {
+  "name": "main.tunnelSocks5Udp.func2",
+  "start": 7926784,
+  "end": 7926880,
+  "file": "./brute_socksbuiltin.go",
+  "line": 106
+ },
+ {
+  "name": "main.tunnelSocks5Udp.func1",
+  "start": 7926880,
+  "end": 7926976,
+  "file": "./brute_socksbuiltin.go",
+  "line": 64
+ },
+ {
+  "name": "main.socks5Handler",
+  "start": 7926976,
+  "end": 7927904,
+  "file": "./brute_socksbuiltin.go",
+  "line": 126
+ },
+ {
+  "name": "main.socksTcpHandler",
+  "start": 7927904,
+  "end": 7930688,
+  "file": "./brute_socksbuiltin.go",
+  "line": 159
+ },
+ {
+  "name": "main.socksTcpHandler.func4",
+  "start": 7930688,
+  "end": 7930784,
+  "file": "./brute_socksbuiltin.go",
+  "line": 198
+ },
+ {
+  "name": "main.socksTcpHandler.func3",
+  "start": 7930784,
+  "end": 7930880,
+  "file": "./brute_socksbuiltin.go",
+  "line": 190
+ },
+ {
+  "name": "main.socksTcpHandler.func2",
+  "start": 7930880,
+  "end": 7930976,
+  "file": "./brute_socksbuiltin.go",
+  "line": 184
+ },
+ {
+  "name": "main.socksTcpHandler.func1",
+  "start": 7930976,
+  "end": 7931072,
+  "file": "./brute_socksbuiltin.go",
+  "line": 170
+ },
+ {
+  "name": "main.tunnelSocks4a",
+  "start": 7931072,
+  "end": 7931904,
+  "file": "./brute_socksbuiltin.go",
+  "line": 212
+ },
+ {
+  "name": "main.socks5Handshake",
+  "start": 7931904,
+  "end": 7933024,
+  "file": "./brute_socksbuiltin.go",
+  "line": 233
+ },
+ {
+  "name": "main.socksProxyHandler",
+  "start": 7933024,
+  "end": 7933952,
+  "file": "./brute_socksbuiltin.go",
+  "line": 292
+ },
+ {
+  "name": "main.socksProxyHandler.func1",
+  "start": 7933952,
+  "end": 7934048,
+  "file": "./brute_socksbuiltin.go",
+  "line": 293
+ },
+ {
+  "name": "main.startSocksProxyListener",
+  "start": 7934048,
+  "end": 7935872,
+  "file": "./brute_socksbuiltin.go",
+  "line": 325
+ },
+ {
+  "name": "main.startSocksProxyListener.func1",
+  "start": 7935872,
+  "end": 7936000,
+  "file": "./brute_socksbuiltin.go",
+  "line": 352
+ },
+ {
+  "name": "main.jpegNew",
+  "start": 7936000,
+  "end": 7939264,
+  "file": "./brute_recorder.go",
+  "line": 62
+ },
+ {
+  "name": "main.jpegNew.func1",
+  "start": 7939264,
+  "end": 7939520,
+  "file": "./brute_recorder.go",
+  "line": 74
+ },
+ {
+  "name": "main.(*aviWriter).jpegWriteStr",
+  "start": 7939520,
+  "end": 7939712,
+  "file": "./brute_recorder.go",
+  "line": 192
+ },
+ {
+  "name": "main.(*aviWriter).jpegWriteLengthField",
+  "start": 7939712,
+  "end": 7940064,
+  "file": "./brute_recorder.go",
+  "line": 228
+ },
+ {
+  "name": "main.(*aviWriter).jpegFinalizeLengthField",
+  "start": 7940064,
+  "end": 7940672,
+  "file": "./brute_recorder.go",
+  "line": 238
+ },
+ {
+  "name": "main.(*aviWriter).jpegAddFrame",
+  "start": 7940672,
+  "end": 7941664,
+  "file": "./brute_recorder.go",
+  "line": 279
+ },
+ {
+  "name": "main.jpegNew.func1.1",
+  "start": 7941664,
+  "end": 7941888,
+  "file": "./brute_recorder.go",
+  "line": 78
+ },
+ {
+  "name": "main.main.func1",
+  "start": 7941984,
+  "end": 7942976,
+  "file": "./brute_ratel.go",
+  "line": 1424
+ },
+ {
+  "name": "main.main.func2.1",
+  "start": 7942976,
+  "end": 7943680,
+  "file": "./brute_ratel.go",
+  "line": 1504
+ },
+ {
+  "name": "main.main.func2.2",
+  "start": 7943680,
+  "end": 7944384,
+  "file": "./brute_ratel.go",
+  "line": 1533
+ },
+ {
+  "name": "main.main.func2.3",
+  "start": 7944384,
+  "end": 7945344,
+  "file": "./brute_ratel.go",
+  "line": 1554
+ },
+ {
+  "name": "main.main.func2.4",
+  "start": 7945344,
+  "end": 7945952,
+  "file": "./brute_ratel.go",
+  "line": 1582
+ },
+ {
+  "name": "main.main.func3",
+  "start": 7945952,
+  "end": 7946496,
+  "file": "./brute_ratel.go",
+  "line": 1632
+ },
+ {
+  "name": "main.main.func4",
+  "start": 7946496,
+  "end": 7947232,
+  "file": "./brute_ratel.go",
+  "line": 1664
+ },
+ {
+  "name": "main.main.func5",
+  "start": 7947232,
+  "end": 7947936,
+  "file": "./brute_ratel.go",
+  "line": 1693
+ },
+ {
+  "name": "main.main.func6",
+  "start": 7947936,
+  "end": 7948896,
+  "file": "./brute_ratel.go",
+  "line": 1713
+ },
+ {
+  "name": "main.main.func7.1",
+  "start": 7948896,
+  "end": 7949440,
+  "file": "./brute_ratel.go",
+  "line": 1892
+ },
+ {
+  "name": "main.main.func7.2",
+  "start": 7949440,
+  "end": 7950176,
+  "file": "./brute_ratel.go",
+  "line": 1925
+ },
+ {
+  "name": "main.main.func7.3",
+  "start": 7950176,
+  "end": 7951136,
+  "file": "./brute_ratel.go",
+  "line": 1948
+ },
+ {
+  "name": "main.main.func7.4",
+  "start": 7951136,
+  "end": 7952096,
+  "file": "./brute_ratel.go",
+  "line": 1973
+ },
+ {
+  "name": "main.main.func7.5",
+  "start": 7952096,
+  "end": 7953056,
+  "file": "./brute_ratel.go",
+  "line": 2002
+ },
+ {
+  "name": "main.main.func7.6",
+  "start": 7953056,
+  "end": 7953792,
+  "file": "./brute_ratel.go",
+  "line": 2021
+ },
+ {
+  "name": "main.DecryptVortexMsg.func1",
+  "start": 7953792,
+  "end": 7954464,
+  "file": "./brute_crypter.go",
+  "line": 617
+ },
+ {
+  "name": "main.EncryptVortexMsg.func1",
+  "start": 7954464,
+  "end": 7955136,
+  "file": "./brute_crypter.go",
+  "line": 550
+ },
+ {
+  "name": "main.init",
+  "start": 7955136,
+  "end": 7956512,
+  "file": "./brute_crypter.go",
+  "line": 13
+ },
+ {
+  "name": "main.map.init.0",
+  "start": 7956512,
+  "end": 7996352,
+  "file": "./brute_crypter.go",
+  "line": 13
+ },
+ {
+  "name": "main.map.init.1",
+  "start": 7996352,
+  "end": 7998752,
+  "file": "./brute_crypter.go",
+  "line": 13
+ },
+ {
+  "name": "main.map.init.2",
+  "start": 7998752,
+  "end": 7999264,
+  "file": "./brute_crypter.go",
+  "line": 13
+ },
+ {
+  "name": "main.map.init.3",
+  "start": 7999264,
+  "end": 8000608,
+  "file": "./brute_crypter.go",
+  "line": 13
+ },
+ {
+  "name": "main.map.init.4",
+  "start": 8000608,
+  "end": 8000928,
+  "file": "./brute_crypter.go",
+  "line": 13
+ },
+ {
+  "name": "main.map.init.5",
+  "start": 8000928,
+  "end": 8014496,
+  "file": "./brute_crypter.go",
+  "line": 13
+ },
+ {
+  "name": "main.br_deleteuser.func2",
+  "start": 8014496,
+  "end": 8014592,
+  "file": "./brute_auth_api.go",
+  "line": 357
+ },
+ {
+  "name": "main.br_resetuser.func2",
+  "start": 8014592,
+  "end": 8014688,
+  "file": "./brute_auth_api.go",
+  "line": 403
+ },
+ {
+  "name": "main.socks5Handshake.func1",
+  "start": 8014688,
+  "end": 8014784,
+  "file": "./brute_socksbuiltin.go",
+  "line": 271
+ },
+ {
+  "name": "main.parse_bgr_cmd.func1",
+  "start": 8014784,
+  "end": 8014880,
+  "file": "./brute_badger_api.go",
+  "line": 1235
+ },
+ {
+  "name": "main.parse_bgr_cmd.func3",
+  "start": 8014880,
+  "end": 8014976,
+  "file": "./brute_badger_api.go",
+  "line": 1240
+ },
+ {
+  "name": "main.parse_bgr_cmd.func4",
+  "start": 8014976,
+  "end": 8015072,
+  "file": "./brute_badger_api.go",
+  "line": 1253
+ },
+ {
+  "name": "main.parse_bgr_cmd.func6",
+  "start": 8015072,
+  "end": 8015168,
+  "file": "./brute_badger_api.go",
+  "line": 1259
+ },
+ {
+  "name": "main.broadcast_creds.func1",
+  "start": 8015168,
+  "end": 8015264,
+  "file": "./brute_notify.go",
+  "line": 104
+ },
+ {
+  "name": "main.process_badger_output.func13",
+  "start": 8015264,
+  "end": 8015360,
+  "file": "./brute_listener_api.go",
+  "line": 5028
+ },
+ {
+  "name": "main.(*c2_arghandler).http_request_handler.func2",
+  "start": 8015360,
+  "end": 8015456,
+  "file": "./brute_listener_api.go",
+  "line": 1765
+ },
+ {
+  "name": "main.(*c2_arghandler).http_request_handler.func6",
+  "start": 8015456,
+  "end": 8015552,
+  "file": "./brute_listener_api.go",
+  "line": 1835
+ },
+ {
+  "name": "main.run_http_listener.func5",
+  "start": 8015552,
+  "end": 8015648,
+  "file": "./brute_listener_api.go",
+  "line": 2639
+ },
+ {
+  "name": "main.run_http_listener.func7",
+  "start": 8015648,
+  "end": 8015744,
+  "file": "./brute_listener_api.go",
+  "line": 2677
+ },
+ {
+  "name": "main.br_addlisteneruri.func1",
+  "start": 8015744,
+  "end": 8015840,
+  "file": "./brute_listener_api.go",
+  "line": 2932
+ },
+ {
+  "name": "main.br_addlisteneruri.func6",
+  "start": 8015840,
+  "end": 8015936,
+  "file": "./brute_listener_api.go",
+  "line": 3029
+ },
+ {
+  "name": "main.br_psexecconfig.func1",
+  "start": 8015936,
+  "end": 8016032,
+  "file": "./brute_server_api.go",
+  "line": 795
+ },
+ {
+  "name": "main.br_fetch_log_list.func1",
+  "start": 8016032,
+  "end": 8016128,
+  "file": "./brute_server_api.go",
+  "line": 134
+ },
+ {
+  "name": "main.br_change_rootpage.func1",
+  "start": 8016128,
+  "end": 8016224,
+  "file": "./brute_server_api.go",
+  "line": 458
+ },
+ {
+  "name": "main.br_stage_builder.func1",
+  "start": 8016224,
+  "end": 8016320,
+  "file": "./brute_listener_api.go",
+  "line": 3566
+ },
+ {
+  "name": "main.br_payloadgen.func2",
+  "start": 8016320,
+  "end": 8016416,
+  "file": "./brute_listener_api.go",
+  "line": 3828
+ },
+ {
+  "name": "main.br_payloadgen.func8",
+  "start": 8016416,
+  "end": 8016512,
+  "file": "./brute_listener_api.go",
+  "line": 3984
+ },
+ {
+  "name": "main.br_payloadgen.func10",
+  "start": 8016512,
+  "end": 8016608,
+  "file": "./brute_listener_api.go",
+  "line": 3989
+ },
+ {
+  "name": "main.br_payloadgen.func11",
+  "start": 8016608,
+  "end": 8016704,
+  "file": "./brute_listener_api.go",
+  "line": 4010
+ },
+ {
+  "name": "main.br_payloadgen.func13",
+  "start": 8016704,
+  "end": 8016800,
+  "file": "./brute_listener_api.go",
+  "line": 4016
+ },
+ {
+  "name": "main.handle_final_dnsA_requests.func2",
+  "start": 8016800,
+  "end": 8016896,
+  "file": "./brute_listener_api.go",
+  "line": 2190
+ },
+ {
+  "name": "main.handle_new_dnsA_requests.func2",
+  "start": 8016896,
+  "end": 8016992,
+  "file": "./brute_listener_api.go",
+  "line": 2264
+ },
+ {
+  "name": "main.handle_existing_dnsTXT_requests.func1",
+  "start": 8016992,
+  "end": 8017088,
+  "file": "./brute_listener_api.go",
+  "line": 2337
+ },
+ {
+  "name": "main.handle_existing_dnsTXT_requests.func2",
+  "start": 8017088,
+  "end": 8017184,
+  "file": "./brute_listener_api.go",
+  "line": 2345
+ },
+ {
+  "name": "main.handle_existing_dnsTXT_requests.func3",
+  "start": 8017184,
+  "end": 8017280,
+  "file": "./brute_listener_api.go",
+  "line": 2361
+ },
+ {
+  "name": "main.handle_new_dnsTXT_requests.func1",
+  "start": 8017280,
+  "end": 8017376,
+  "file": "./brute_listener_api.go",
+  "line": 2392
+ },
+ {
+  "name": "main.run_dns_listener.func1.1",
+  "start": 8017376,
+  "end": 8017472,
+  "file": "./brute_listener_api.go",
+  "line": 2502
+ },
+ {
+  "name": "main.run_dns_listener.func4",
+  "start": 8017472,
+  "end": 8017568,
+  "file": "./brute_listener_api.go",
+  "line": 2535
+ },
+ {
+  "name": "main.br_enabled_dns_debug.func1",
+  "start": 8017568,
+  "end": 8017664,
+  "file": "./brute_listener_api.go",
+  "line": 315
+ },
+ {
+  "name": "main.br_enabled_dns_debug.func2",
+  "start": 8017664,
+  "end": 8017760,
+  "file": "./brute_listener_api.go",
+  "line": 317
+ },
+ {
+  "name": "main.br_add_command_registry.func6",
+  "start": 8017760,
+  "end": 8017856,
+  "file": "./brute_server_api.go",
+  "line": 1169
+ },
+ {
+  "name": "main.br_validate_useragent.func1",
+  "start": 8017856,
+  "end": 8017952,
+  "file": "./brute_listener_api.go",
+  "line": 291
+ },
+ {
+  "name": "main.br_validate_useragent.func2",
+  "start": 8017952,
+  "end": 8018048,
+  "file": "./brute_listener_api.go",
+  "line": 294
+ },
+ {
+  "name": "main.ws_api_listener.func2",
+  "start": 8018048,
+  "end": 8018144,
+  "file": "./brute_server_api.go",
+  "line": 612
+ },
+ {
+  "name": "main.ratel_config_parser.func1",
+  "start": 8018144,
+  "end": 8018240,
+  "file": "./brute_ratel.go",
+  "line": 543
+ },
+ {
+  "name": "main.ratel_config_parser.func2",
+  "start": 8018240,
+  "end": 8018336,
+  "file": "./brute_ratel.go",
+  "line": 545
+ }
+]

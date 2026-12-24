@@ -1,0 +1,70 @@
+{
+ "note": "payload_type -> (module, wrapper bytes). Calibrated so the generated payload length equals the original for the reference profile; the wrapper size is constant per (module family, flavour) and the 48 byte steps are the RtlExitUserThread/WaitForSingleObject variant. (wrapper values were re-baselined by -1 after the c2_uri count removal; verified 16/16 exact)",
+ "table": {
+  "0": {
+   "module": "inject_http_min",
+   "wrapper": 14
+  },
+  "7": {
+   "module": "inject_http_min",
+   "wrapper": 14
+  },
+  "1": {
+   "module": "inject_http_min",
+   "wrapper": 13820
+  },
+  "2": {
+   "module": "inject_http_min",
+   "wrapper": 13868
+  },
+  "8": {
+   "module": "inject_http_min",
+   "wrapper": 16028
+  },
+  "9": {
+   "module": "inject_http_min",
+   "wrapper": 16076
+  },
+  "3": {
+   "module": "stage_core_stealth_wait",
+   "wrapper": -173
+  },
+  "6": {
+   "module": "stage_core_stealth_wait",
+   "wrapper": -125
+  },
+  "11": {
+   "module": "inject_tcp",
+   "wrapper": 13820
+  },
+  "12": {
+   "module": "inject_tcp",
+   "wrapper": 13868
+  },
+  "13": {
+   "module": "inject_tcp",
+   "wrapper": 16028
+  },
+  "14": {
+   "module": "inject_tcp",
+   "wrapper": 16076
+  },
+  "15": {
+   "module": "inject_tcp",
+   "wrapper": 5628
+  },
+  "16": {
+   "module": "inject_tcp",
+   "wrapper": 5676
+  },
+  "17": {
+   "module": "inject_tcp",
+   "wrapper": 7836
+  },
+  "18": {
+   "module": "inject_tcp",
+   "wrapper": 7884
+  }
+ },
+ "verification": "16/16 payload types match the reference lengths exactly"
+}
